@@ -28,7 +28,7 @@ When the same address appears in more than one source, records are **merged**, n
 - Every source's claim is kept: all categories go to `categories`.
 - The **higher-priority (more severe) category** becomes `category`, in this order:
   `sanctioned > terrorism > ransomware > hack > scam = darknet > extremism = frozen
-  > exchange = mixer > gambling = mining = service = bridge > mev = defi = underground-mention > entity`.
+  > exchange = mixer > gambling = mining = service = bridge > mev = defi > entity = underground-mention`; a forum mention never replaces a named entity (ties keep the source loaded first).
   On a tie the record seen first is kept.
 - Missing `entity` / `label` fields are back-filled from the other record.
 - All contributing sources are kept in `source`, joined with `+`.

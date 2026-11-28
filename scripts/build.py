@@ -220,8 +220,8 @@ CATEGORY_PRIORITY = {
     "darknet": 5, "extremism": 4, "frozen": 4,
     "exchange": 3, "mixer": 3,
     "gambling": 2, "mining": 2, "service": 2, "bridge": 2,
-    "mev": 1, "defi": 1, "underground-mention": 1,
-    "entity": 0, "": 0,
+    "mev": 1, "defi": 1,
+    "entity": 0, "underground-mention": 0, "": 0,
 }
 
 
@@ -925,7 +925,8 @@ def load_stablecoin_blacklists():
 # an exchange deposit), so these claims rank low and never override another
 # source; an address that never transacted is dropped (scripts/check_activity.py).
 _FORUM_TLDS = ("io", "net", "com", "ru", "su", "ws", "org", "ga", "pw", "sx",
-               "biz", "name", "onion", "cc", "is", "vc")
+               "biz", "name", "onion", "cc", "is", "vc", "cash", "pro", "la",
+               "me", "to", "cm", "club")
 
 
 def forum_name(src):

@@ -316,3 +316,17 @@ def test_forum_never_overrides_and_only_adds_tag(tmp_path, monkeypatch):
     assert r["categories"] == "exchange;underground-mention"
     assert "forum:cracked" in r["tags"].split(";")
     assert not build.is_conflict(r)
+
+
+def test_forum_mention_does_not_replace_named_entity(tmp_path, monkeypatch):
+    link = "0x514910771af9ca656af840dff83e8264ecf986ca"
+    build.add(link, "ethereum", "chainlink", "Chainlink: LINK Token", "entity",
+              "eth-labels", "u", "medium")
+    _forum_inputs(tmp_path, monkeypatch,
+                  f"{link},ethereum,breached_vc_2022,mention,1\n",
+                  f"{link},ethereum,5,2026-11-28\n")
+    build.load_forum_leaks()
+    r = final(link)
+    assert r["category"] == "entity" and r["label"] == "Chainlink: LINK Token"
+    assert r["categories"] == "entity;underground-mention"
+    assert "forum:breached.vc" in r["tags"]

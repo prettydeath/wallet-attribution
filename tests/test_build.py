@@ -246,3 +246,73 @@ def test_write_outputs_end_to_end(tmp_path, monkeypatch):
     all_rows = {r["address"]: r for r in build._read_csv("_all.csv")}
     assert all_rows[ROUTER]["category"] == "mixer"
     assert all_rows[ROUTER]["first_seen"] == build.TODAY
+
+
+# --- forum leaks --------------------------------------------------------------
+
+@pytest.mark.parametrize("src,expected", [
+    ("bhf_io_2018", ("bhf.io", "2018")),
+    ("darkmoney", ("darkmoney", "")),
+    ("ru_botmastersupport_com_2021", ("ru.botmastersupport.com", "2021")),
+    ("help_hack_2016", ("help_hack", "2016")),
+    ("omerta_cc_2021", ("omerta.cc", "2021")),
+])
+def test_forum_name(src, expected):
+    assert build.forum_name(src) == expected
+
+
+def _forum_inputs(tmp_path, monkeypatch, wallets, activity):
+    (tmp_path / "inputs").mkdir()
+    (tmp_path / "inputs" / "forum_wallets.csv").write_text(
+        "address,network,forum,kind,mentions\n" + wallets, encoding="utf-8")
+    (tmp_path / "inputs" / "forum_activity.csv").write_text(
+        "address,network,n_tx,checked\n" + activity, encoding="utf-8")
+    monkeypatch.setattr(build, "ROOT", str(tmp_path))
+
+
+BTC = "1BoatSLRHtKNngkdXEeobR76b53LETtpyT"
+
+
+def test_forum_mention_is_low_and_tagged(tmp_path, monkeypatch):
+    _forum_inputs(tmp_path, monkeypatch,
+                  f"{BTC},bitcoin,legalizer_2018,mention,3\n",
+                  f"{BTC},bitcoin,12,2026-11-28\n")
+    assert build.load_forum_leaks() == 1
+    r = final(BTC, "bitcoin")
+    assert r["category"] == "underground-mention"
+    assert r["confidence"] == "low"
+    assert r["method"] == "leak"
+    assert r["entity"] == "legalizer"
+    assert r["label"] == "Mentioned on legalizer (2018 leak, 3 messages)"
+    assert r["tags"] == "forum:legalizer"
+
+
+def test_forum_drops_inactive_and_routes_evm_to_active_chain(tmp_path,
+                                                             monkeypatch):
+    evm = "0x" + "a" * 40
+    _forum_inputs(tmp_path, monkeypatch,
+                  f"{BTC},bitcoin,nulled_2016,mention,1\n"
+                  f"{evm},ethereum,omerta_cc_2021,user_deposit,1\n",
+                  f"{BTC},bitcoin,0,2026-11-28\n"
+                  f"{evm},ethereum,0,2026-11-28\n{evm},bsc,4,2026-11-28\n")
+    assert build.load_forum_leaks() == 1
+    assert (BTC, "bitcoin") not in build.records
+    assert (evm, "ethereum") not in build.records
+    r = final(evm, "bsc")
+    assert r["label"] == "omerta.cc user deposit address (2021 leak)"
+    assert r["tags"] == "deposit;forum-deposit;forum:omerta.cc"
+
+
+def test_forum_never_overrides_and_only_adds_tag(tmp_path, monkeypatch):
+    build.add(BINANCE, "ethereum", "Binance", "Binance 14", "exchange",
+              "eth-labels", "u", "medium")
+    _forum_inputs(tmp_path, monkeypatch,
+                  f"{BINANCE},ethereum,cracked_2019,mention,2\n",
+                  f"{BINANCE},ethereum,99,2026-11-28\n")
+    build.load_forum_leaks()
+    r = final(BINANCE)
+    assert r["category"] == "exchange" and r["entity"] == "Binance"
+    assert r["confidence"] == "medium"
+    assert r["categories"] == "exchange;underground-mention"
+    assert "forum:cracked" in r["tags"].split(";")
+    assert not build.is_conflict(r)

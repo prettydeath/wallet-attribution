@@ -12,3 +12,7 @@ __pycache__/
 # AI agent local state (may contain secrets)
 .claude/
 .specstory/
+
+# private exporters and raw inputs (not published)
+scripts/private/
+inputs/_raw/

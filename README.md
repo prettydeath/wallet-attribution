@@ -1,6 +1,6 @@
 # wallet-attribution
 
-![Addresses](https://img.shields.io/badge/addresses-635%2C692-2ea44f)
+![Addresses](https://img.shields.io/badge/addresses-652%2C408-2ea44f)
 ![Networks](https://img.shields.io/badge/networks-48-1f6feb)
 ![Exchange wallets](https://img.shields.io/badge/exchange%20wallets-383%2C599-e3742f)
 ![Format](https://img.shields.io/badge/format-CSV%20%2B%20JSON-6f42c1)
@@ -8,7 +8,8 @@
 
 An aggregated, normalized dataset of **attributed cryptocurrency addresses** —
 exchanges, sanctioned entities, hackers, ransomware, scams, mixers, mining
-pools, gambling, bridges and DeFi protocols —
+pools, gambling, bridges and DeFi protocols, plus addresses seen in public
+leaks of underground forums —
 built entirely from **free, public sources** and stored as plain **CSV + JSON**
 per network.
 

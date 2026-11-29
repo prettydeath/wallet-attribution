@@ -221,7 +221,7 @@ CATEGORY_PRIORITY = {
     "exchange": 3, "mixer": 3,
     "gambling": 2, "mining": 2, "service": 2, "bridge": 2,
     "mev": 1, "defi": 1,
-    "entity": 0, "": 0,
+    "entity": 0, "underground-mention": 0, "": 0,
 }
 
 
@@ -240,7 +240,7 @@ def _valid(address, network):
 
 
 def add(address, network, entity, label, category, source, source_url,
-        confidence="medium"):
+        confidence="medium", tags=()):
     """Record one source's claim about an address. Claims are merged into a
     single output record by finalize() once every source is loaded."""
     address = norm_addr(address)
@@ -260,6 +260,7 @@ def add(address, network, entity, label, category, source, source_url,
         "entity": entity or "", "label": label or "",
         "category": category or "", "source": source,
         "source_url": source_url, "confidence": confidence,
+        "tags": tuple(tags),
     })
 
 
@@ -272,9 +273,11 @@ SOURCE_METHOD = {
     "graphsense": "curated", "cex-list": "curated", "forta": "curated",
     "mew-ethereum-lists": "curated", "ransomwhere": "curated",
     "eth-labels": "scraped", "etherscan-labels": "scraped",
+    "forum-leaks": "leak",
 }
 METHOD_RANK = {"official": 5, "onchain-event": 4, "curated": 3, "api": 2,
-               "scraped": 1}
+               "scraped": 1, "leak": 1}
+CONFIDENCE_RANK = {"high": 3, "medium": 2, "low": 1}
 
 
 def method_of(source):
@@ -361,13 +364,15 @@ def finalize(rec, first_seen=None):
         tags.update(t for t, rx in TAG_RULES if rx.search(c["label"]))
     if any(c["source"] in CURRENT_FREEZE_SOURCES for c in claims):
         tags.add("frozen-current")
+    for c in claims:                    # explicit tags travel with any claim
+        tags.update(c.get("tags", ()))
 
     return {
         "address": rec["address"], "network": rec["network"],
         "entity": entity, "label": label, "category": top,
         "source": "+".join(sources), "source_url": best["source_url"],
-        "confidence": ("high" if any(c["confidence"] == "high"
-                                     for c in top_claims) else "medium"),
+        "confidence": max((c["confidence"] for c in top_claims),
+                          key=lambda x: CONFIDENCE_RANK.get(x, 2)),
         "last_updated": TODAY,
         "categories": ";".join(cats),
         "tags": ";".join(sorted(tags)),
@@ -913,7 +918,70 @@ def load_stablecoin_blacklists():
     print(f"  stablecoin-blacklists: {len(rows)} rows"); return len(rows)
 
 
-# --- 10) API-enriched labels (produced by scripts/enrich.py) -----------------
+# --- 10) public leaks of underground forums (inputs/forum_wallets.csv) ------
+# Addresses found in leaked databases of underground forums. Only the fact
+# "this address appears on forum X" is kept - no usernames, no message text.
+# A mention says nothing about who owns the address (seller, buyer, escrow,
+# an exchange deposit), so these claims rank low and never override another
+# source; an address that never transacted is dropped (scripts/check_activity.py).
+_FORUM_TLDS = ("io", "net", "com", "ru", "su", "ws", "org", "ga", "pw", "sx",
+               "biz", "name", "onion", "cc", "is", "vc", "cash", "pro", "la",
+               "me", "to", "cm", "club")
+
+
+def forum_name(src):
+    """`bhf_io_2018` -> (`bhf.io`, `2018`); `darkmoney` -> (`darkmoney`, ``)."""
+    m = re.fullmatch(r"(.+?)_(\d{4})", src)
+    base, year = (m.group(1), m.group(2)) if m else (src, "")
+    parts = base.split("_")
+    if len(parts) > 1 and parts[-1] in _FORUM_TLDS:
+        base = ".".join(["_".join(parts[:-1]), parts[-1]]).replace("_", ".")
+    return base, year
+
+
+def _active_networks(addr, network, activity):
+    """Networks on which the address has transactions (EVM: ethereum or bsc)."""
+    nets = ("ethereum", "bsc") if network == "ethereum" else (network,)
+    key = addr.lower() if network == "ethereum" else addr
+    return [n for n in nets
+            if int((activity.get((key, n)) or {}).get("n_tx") or 0) > 0]
+
+
+def load_forum_leaks():
+    path = os.path.join(ROOT, "inputs", "forum_wallets.csv")
+    act_path = os.path.join(ROOT, "inputs", "forum_activity.csv")
+    if not os.path.exists(path) or not os.path.exists(act_path):
+        return 0
+    with open(act_path, newline="", encoding="utf-8") as f:
+        activity = {(r["address"], r["network"]): r for r in csv.DictReader(f)}
+    url = ("https://github.com/prettydeath/wallet-attribution/blob/main/"
+           "schema.md#forum-leaks")
+    n = dropped = 0
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            nets = _active_networks(r["address"], r["network"], activity)
+            if not nets:
+                dropped += 1
+                continue
+            forum, year = forum_name(r["forum"])
+            leak = f"{year} leak" if year else "leak"
+            if r["kind"] == "user_deposit":
+                label = f"{forum} user deposit address ({leak})"
+                tags = (f"forum:{forum}", "forum-deposit")
+            else:
+                k = int(r["mentions"] or 1)
+                label = (f"Mentioned on {forum} ({leak}, "
+                         f"{k} message{'s' if k != 1 else ''})")
+                tags = (f"forum:{forum}",)
+            for net in nets:
+                add(r["address"], net, forum, label, "underground-mention",
+                    "forum-leaks", url, "low", tags)
+                n += 1
+    print(f"  forum-leaks: {n} rows ({dropped} without on-chain activity dropped)")
+    return n
+
+
+# --- 11) API-enriched labels (produced by scripts/enrich.py) -----------------
 def load_enriched():
     path = os.path.join(ROOT, "enriched", "api_labels.jsonl")
     if not os.path.exists(path):
@@ -1178,6 +1246,7 @@ def main():
     load_etherscanlabels()
     load_ransomwhere()
     load_stablecoin_blacklists()
+    load_forum_leaks()
     load_enriched()
     stats = write_outputs()
     print(f"\n✓ {stats['total']} unique (address, network) records")

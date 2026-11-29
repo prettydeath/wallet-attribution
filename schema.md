@@ -13,11 +13,11 @@ were added in November 2026 and are appended at the end, so positional readers k
 | `category`     | string | One of the categories below (`exchange`, `sanctioned`, `scam`, `hack`, `ransomware`, `mixer`, `mining`, …). |
 | `source`       | string | Upstream dataset(s). Multiple joined with `+` when records were merged.      |
 | `source_url`   | string | Link to the upstream dataset.                                               |
-| `confidence`   | string | `high` (curated / official lists) or `medium` (scraped labels).             |
+| `confidence`   | string | `high` (curated / official lists), `medium` (scraped labels) or `low` (an address seen in a forum leak, nothing more). |
 | `last_updated` | string | ISO date the record was (re)built.                                          |
 | `categories`   | string | Every category any source gave the address, most severe first, `;`-separated (e.g. `frozen;exchange`). `category` is the first one. |
 | `tags`         | string | `;`-separated qualifiers — see *Tags* below.                                 |
-| `method`       | string | How the strongest source behind `category` knows it: `official` (OFAC list, exchange's own proof-of-reserves disclosure), `onchain-event` (stablecoin blacklist events), `curated` (GraphSense, Forta, cex-list, MEW, Ransomwhere), `api` (enrich.py providers), `scraped` (explorer label pages). |
+| `method`       | string | How the strongest source behind `category` knows it: `official` (OFAC list, exchange's own proof-of-reserves disclosure), `onchain-event` (stablecoin blacklist events), `curated` (GraphSense, Forta, cex-list, MEW, Ransomwhere), `api` (enrich.py providers), `scraped` (explorer label pages), `leak` (public leaks of underground forums). |
 | `first_seen`   | string | ISO date of the first build that contained the record. Records present before the schema change carry their last build date before it (`2026-10-01`). |
 
 ## Uniqueness & merge rules
@@ -28,11 +28,11 @@ When the same address appears in more than one source, records are **merged**, n
 - Every source's claim is kept: all categories go to `categories`.
 - The **higher-priority (more severe) category** becomes `category`, in this order:
   `sanctioned > terrorism > ransomware > hack > scam = darknet > extremism = frozen
-  > exchange = mixer > gambling = mining = service = bridge > mev = defi > entity`.
+  > exchange = mixer > gambling = mining = service = bridge > mev = defi > entity = underground-mention`; a forum mention never replaces a named entity (ties keep the source loaded first).
   On a tie the record seen first is kept.
 - Missing `entity` / `label` fields are back-filled from the other record.
 - All contributing sources are kept in `source`, joined with `+`.
-- If any source backing the winning category is `high` confidence, the record is `high`.
+- The record takes the highest confidence among the sources backing the winning category.
 - **Sanctions are verified.** Only the current OFAC SDN list (`ofac-sdn`) can make
   an address `sanctioned`. A sanction label from any other dataset (Etherscan
   "OFAC Blocked", eth-labels, GraphSense) is re-read without the sanction words —
@@ -66,6 +66,7 @@ and `source = cex-list+eth-labels`.
 | `bridge` | Cross-chain bridges. | eth-labels |
 | `mev` | MEV bots and block builders. | eth-labels |
 | `defi` | DeFi protocol contracts (DEXes, lending, staking…). | eth-labels, graphsense |
+| `underground-mention` | The address appears in a public leak of an underground forum (posts, private messages, or the forum's own deposit addresses). It does **not** say who owns it — seller, buyer, escrow or an exchange deposit — so it never overrides another category. | forum-leaks |
 | `entity` | A known named entity that doesn't fit the buckets above. | all |
 
 Labels from free-form datasets (eth-labels, etherscan-labels) are categorised by
@@ -85,8 +86,28 @@ mixer), then the exact label-slug table `SLUG_CATEGORY`, then softer keywords
 | `frozen-current` | In the **current** USDT/USDC blacklist (replayed contract events). |
 | `unverified-sanctions-label` | Some dataset called it sanctioned, the current SDN list does not. |
 | `ofac-delisted-2025-03-21` | Tornado.Cash address delisted by OFAC. |
+| `forum:<name>` | Seen in the public leak of that underground forum (added even when another category wins). |
+| `forum-deposit` | A deposit address the forum issued to a user (custodial, controlled by the forum operator). |
 
 Tags from free-text sources (MEW dark-list comments) are not derived.
+
+## Forum leaks
+
+`source = forum-leaks`, `method = leak`, `confidence = low`, `category = underground-mention`.
+Wallet addresses extracted from databases of underground forums that have leaked
+publicly (BHF, Nulled, Cracked, OGUsers, Breached, xss.is, omerta.cc and others).
+Only the fact *"this address appears on forum X"* is published: no usernames,
+no message text, no links to the dumps. Databases obtained through seizures or
+from criminal cases are not used.
+
+- `label`: `Mentioned on <forum> (<year> leak, <n> messages)`, or
+  `<forum> user deposit address (<year> leak)` for addresses the forum generated.
+- Every address passes a checksum check (base58check / bech32) and must have
+  on-chain activity (`scripts/check_activity.py`, cached in
+  `inputs/forum_activity.csv`); an EVM address is placed on Ethereum or BSC,
+  wherever it transacted.
+- The input is `inputs/forum_wallets.csv` (address, network, forum, kind,
+  mentions), prepared by `scripts/prepare_forum.py`.
 
 ## Build artefacts
 

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" role="img" aria-label="Records by network">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#14263d"/></linearGradient></defs>
+<rect width="1200" height="572" rx="20" fill="url(#bg)"/>
+<text x="40" y="52" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="600" fill="#f2f5f9">Records by network</text>
+<text x="40" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="17" fill="#9db3cc">49 networks · build 2026-12-01</text>
+<text x="234" y="116" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">bitcoin</text>
+<rect x="250" y="102" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="102" width="800" height="20" rx="4" fill="#6da6ee"/>
+<text x="1060" y="117" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">504,203</text>
+<text x="234" y="150" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">ethereum</text>
+<rect x="250" y="136" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="136" width="367" height="20" rx="4" fill="#6da6ee"/>
+<text x="627" y="151" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">105,827</text>
+<text x="234" y="184" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">tron</text>
+<rect x="250" y="170" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="170" width="106" height="20" rx="4" fill="#6da6ee"/>
+<text x="366" y="185" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">8,921</text>
+<text x="234" y="218" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">base</text>
+<rect x="250" y="204" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="204" width="88" height="20" rx="4" fill="#6da6ee"/>
+<text x="348" y="219" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">6,046</text>
+<text x="234" y="252" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">avalanche</text>
+<rect x="250" y="238" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="238" width="85" height="20" rx="4" fill="#6da6ee"/>
+<text x="345" y="253" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">5,649</text>
+<text x="234" y="286" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">worldchain</text>
+<rect x="250" y="272" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="272" width="79" height="20" rx="4" fill="#6da6ee"/>
+<text x="339" y="287" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">4,902</text>
+<text x="234" y="320" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">polygon</text>
+<rect x="250" y="306" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="306" width="79" height="20" rx="4" fill="#6da6ee"/>
+<text x="339" y="321" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">4,877</text>
+<text x="234" y="354" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">bsc</text>
+<rect x="250" y="340" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="340" width="67" height="20" rx="4" fill="#6da6ee"/>
+<text x="327" y="355" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">3,519</text>
+<text x="234" y="388" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">arbitrum</text>
+<rect x="250" y="374" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="374" width="65" height="20" rx="4" fill="#6da6ee"/>
+<text x="325" y="389" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">3,320</text>
+<text x="234" y="422" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">optimism</text>
+<rect x="250" y="408" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="408" width="53" height="20" rx="4" fill="#6da6ee"/>
+<text x="313" y="423" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">2,205</text>
+<text x="234" y="456" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">fantom</text>
+<rect x="250" y="442" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="442" width="27" height="20" rx="4" fill="#6da6ee"/>
+<text x="287" y="457" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">570</text>
+<text x="234" y="490" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">celo</text>
+<rect x="250" y="476" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="476" width="24" height="20" rx="4" fill="#6da6ee"/>
+<text x="284" y="491" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">466</text>
+<text x="234" y="524" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">+37 more</text>
+<rect x="250" y="510" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="510" width="53" height="20" rx="4" fill="#5b7896"/>
+<text x="313" y="525" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">2,226</text>
+</svg>

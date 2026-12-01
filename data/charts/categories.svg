@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 742" role="img" aria-label="Records by category">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#14263d"/></linearGradient></defs>
+<rect width="1200" height="742" rx="20" fill="url(#bg)"/>
+<text x="40" y="52" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="600" fill="#f2f5f9">Records by category</text>
+<text x="40" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="17" fill="#9db3cc">652,731 addresses · build 2026-12-01</text>
+<text x="234" y="116" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">exchange</text>
+<rect x="250" y="102" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="102" width="800" height="20" rx="4" fill="#6da6ee"/>
+<text x="1060" y="117" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">383,599</text>
+<text x="234" y="150" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">scam</text>
+<rect x="250" y="136" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="136" width="344" height="20" rx="4" fill="#e0a43a"/>
+<text x="604" y="151" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">71,082</text>
+<text x="234" y="184" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">entity</text>
+<rect x="250" y="170" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="170" width="311" height="20" rx="4" fill="#5b7896"/>
+<text x="571" y="185" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">57,953</text>
+<text x="234" y="218" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">mining</text>
+<rect x="250" y="204" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="204" width="251" height="20" rx="4" fill="#6da6ee"/>
+<text x="511" y="219" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">37,893</text>
+<text x="234" y="252" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">mixer</text>
+<rect x="250" y="238" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="238" width="248" height="20" rx="4" fill="#e0a43a"/>
+<text x="508" y="253" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">36,777</text>
+<text x="234" y="286" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">underground-mention</text>
+<rect x="250" y="272" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="272" width="167" height="20" rx="4" fill="#5b7896"/>
+<text x="427" y="287" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">16,716</text>
+<text x="234" y="320" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">defi</text>
+<rect x="250" y="306" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="306" width="148" height="20" rx="4" fill="#6da6ee"/>
+<text x="408" y="321" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">13,045</text>
+<text x="234" y="354" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">frozen</text>
+<rect x="250" y="340" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="340" width="139" height="20" rx="4" fill="#e0a43a"/>
+<text x="399" y="355" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">11,613</text>
+<text x="234" y="388" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">ransomware</text>
+<rect x="250" y="374" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="374" width="137" height="20" rx="4" fill="#eb6834"/>
+<text x="397" y="389" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">11,247</text>
+<text x="234" y="422" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">mev</text>
+<rect x="250" y="408" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="408" width="79" height="20" rx="4" fill="#6da6ee"/>
+<text x="339" y="423" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">3,759</text>
+<text x="234" y="456" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">gambling</text>
+<rect x="250" y="442" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="442" width="67" height="20" rx="4" fill="#e0a43a"/>
+<text x="327" y="457" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">2,706</text>
+<text x="234" y="490" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">bridge</text>
+<rect x="250" y="476" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="476" width="62" height="20" rx="4" fill="#6da6ee"/>
+<text x="322" y="491" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">2,293</text>
+<text x="234" y="524" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">hack</text>
+<rect x="250" y="510" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="510" width="55" height="20" rx="4" fill="#eb6834"/>
+<text x="315" y="525" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">1,830</text>
+<text x="234" y="558" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">sanctioned</text>
+<rect x="250" y="544" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="544" width="42" height="20" rx="4" fill="#eb6834"/>
+<text x="302" y="559" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">1,065</text>
+<text x="234" y="592" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">extremism</text>
+<rect x="250" y="578" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="578" width="29" height="20" rx="4" fill="#eb6834"/>
+<text x="289" y="593" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">519</text>
+<text x="234" y="626" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">service</text>
+<rect x="250" y="612" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="612" width="28" height="20" rx="4" fill="#6da6ee"/>
+<text x="288" y="627" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">475</text>
+<text x="234" y="660" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">terrorism</text>
+<rect x="250" y="646" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="646" width="16" height="20" rx="4" fill="#eb6834"/>
+<text x="276" y="661" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">155</text>
+<text x="234" y="694" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#9db3cc">darknet</text>
+<rect x="250" y="680" width="800" height="20" rx="4" fill="#22384f"/>
+<rect x="250" y="680" width="3" height="20" rx="4" fill="#eb6834"/>
+<text x="263" y="695" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#f2f5f9">4</text>
+</svg>

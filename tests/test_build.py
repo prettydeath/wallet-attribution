@@ -369,3 +369,20 @@ def test_freeze_alert_other_chains(tmp_path, monkeypatch):
     s = final("Aw6YNM6EZMpAUtEi3HJK75DBP6UAa2U4natSnVtKBiMU", "solana")
     assert s["source"] == "circle-blacklist"
     assert s["label"] == "USDC frozen by Circle (token account owner)"
+
+
+def test_changelog_keeps_hand_written_notes(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "ROOT", str(tmp_path))
+    (tmp_path / "CHANGELOG.md").write_text(
+        f"# Data changelog\n\nintro\n\n## {build.TODAY}\n\n- new source `x`\n"
+        "- total records: 10\n- added: 1\n- removed: 0\n- category changed: 1\n"
+        "  - entity → scam: 1\n\n## 2020-01-01\n\n- total records: 9\n",
+        encoding="utf-8")
+    build.update_changelog({"total": 12, "added": 2, "removed": 0,
+                            "category_changed": 0, "transitions": []})
+    text = (tmp_path / "CHANGELOG.md").read_text(encoding="utf-8")
+    today = text.split(f"## {build.TODAY}\n", 1)[1].split("\n## ", 1)[0]
+    assert "- new source `x`" in today
+    assert "- total records: 12" in today and "total records: 10" not in today
+    assert "entity → scam" not in today
+    assert text.count(f"## {build.TODAY}") == 1 and "## 2020-01-01" in text

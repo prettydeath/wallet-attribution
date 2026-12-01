@@ -1170,6 +1170,10 @@ def update_removed(changes, prev, cur):
     return len(out)
 
 
+_GENERATED_LINE = re.compile(
+    r"- (total records|added|removed|category changed): \d+$|  - .+ → .+: \d+$")
+
+
 def update_changelog(summary):
     """Insert/replace today's section in CHANGELOG.md (newest first)."""
     path = os.path.join(ROOT, "CHANGELOG.md")
@@ -1177,9 +1181,15 @@ def update_changelog(summary):
     text = open(path, encoding="utf-8").read() if os.path.exists(path) else head
     if not text.startswith("# Data changelog"):
         text = head + "\n" + text
-    # drop an existing section for today (re-runs on the same day)
+    # drop an existing section for today (re-runs on the same day), but keep
+    # hand-written notes in it (anything that is not a generated count line)
+    notes = []
+    m = re.search(rf"\n## {TODAY}\n(.*?)(?=\n## |\Z)", text, flags=re.S)
+    if m:
+        notes = [ln for ln in m.group(1).splitlines()
+                 if ln.strip() and not _GENERATED_LINE.match(ln)]
     text = re.sub(rf"\n## {TODAY}\n.*?(?=\n## |\Z)", "", text, flags=re.S)
-    lines = [f"## {TODAY}", "",
+    lines = [f"## {TODAY}", "", *notes,
              f"- total records: {summary['total']}",
              f"- added: {summary['added']}",
              f"- removed: {summary['removed']}",

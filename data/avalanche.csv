@@ -4282,12 +4282,14 @@ address,network,entity,label,category,source,source_url,confidence,last_updated,
 0x03e6fa590cadcf15a38e86158e9b3d06ff3399ba,avalanche,KuCoin,KuCoin 24,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x061f7937b7b2bc7596539959804f86538b6368dc,avalanche,KuCoin,KuCoin: Deposit Funder 1,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
 0x0c32131b67a9306a42e5b66f869bc213d40e43f0,avalanche,KuCoin,KuCoin: Deposit Funder 15,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
+0x14122052dcc241a94d547a363392033640165663,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x14ea40648fc8c1781d19363f5b9cc9a877ac2469,avalanche,KuCoin,KuCoin 35,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x1692e170361cefd1eb7240ec13d048fd9af6d667,avalanche,KuCoin,KuCoin 5,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
-0x17a30350771d02409046a683b18fe1c13ccfc4a8,avalanche,KuCoin,KuCoin 40,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x17a30350771d02409046a683b18fe1c13ccfc4a8,avalanche,KuCoin,KuCoin 40,exchange,eth-labels+defillama-cex,https://github.com/dawsbot/eth-labels,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0x189b24f3eb15dc71b4fc57c5914e7e9b3246e449,avalanche,KuCoin,KuCoin 68,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x18b0f4547a89fe4c5fe84f258bea3601fa281e9f,avalanche,KuCoin,KuCoin 57,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x1dd9319a115d36bd0f71c276844f67171678e17b,avalanche,KuCoin,KuCoin 42,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x220c2d49baa852bb884b97b09b07a6fe724f8e6d,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x22dc53fc2ed383e4bf849b1054f1b86c127fde3e,avalanche,KuCoin,KuCoin 62,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x245654d7db653ff134ea032f671ef2730333f42c,avalanche,KuCoin,KuCoin: Deposit Funder 9,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
 0x2602669a92fccf44e5319ff51b0f453aab9db021,avalanche,KuCoin,KuCoin: Deposit Funder 2,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
@@ -4295,29 +4297,37 @@ address,network,entity,label,category,source,source_url,confidence,last_updated,
 0x2933782b5a8d72f2754103d1489614f29bfa4625,avalanche,KuCoin,KuCoin: Wallet,exchange,eth-labels+defillama-cex,https://github.com/dawsbot/eth-labels,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0x2a8c8b09bd77c13980495a959b26c1305166a57f,avalanche,KuCoin,KuCoin 41,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x2b5634c42055806a59e9107ed44d43c426e58258,avalanche,KuCoin,KuCoin 1,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x2c1ef88eb06a617b14d0c30248543004748da672,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x2d964ee844c35a72c6a9d498d54c8a9910cf6914,avalanche,KuCoin,KuCoin 59,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x33a28d7a0c94599edb670fcce5dfa9d4c072314e,avalanche,KuCoin,KuCoin 58,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x38285671612d6f0ef7c3483f500d39fa71d66a1c,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x3ad7d43702bc2177cc9ec655b6ee724136891ef4,avalanche,KuCoin,KuCoin 44,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x41e29c02713929f800419abe5770faa8a5b4dadc,avalanche,KuCoin,KuCoin 16,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x439ef8dd8e50d632f6e5802869fd13af430de84f,avalanche,KuCoin,KuCoin: Deposit Funder 13,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
+0x4413e5043d4dc332b28cf80ada3d18dd2a1c5ebd,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x441454b3d857fe365b7defe8cb3e4f498ec91eac,avalanche,KuCoin,KuCoin 33,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x446b86a33e2a438f569b15855189e3da28d027ba,avalanche,KuCoin,KuCoin 38,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x45300136662dd4e58fc0df61e6290dffd992b785,avalanche,KuCoin,KuCoin 17,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x4ad64983349c49defe8d7a4686202d24b25d0ce8,avalanche,KuCoin,KuCoin 4,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x4c7e754f2276af250e4f622ea5a72985e37df0c9,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x4cf8800ccc0a56396f77b1e7c46160f5df0e09a5,avalanche,KuCoin,KuCoin 56,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
-0x4e75e27e5aa74f0c7a9d4897dc10ef651f3a3995,avalanche,KuCoin,KuCoin 32,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x4e75e27e5aa74f0c7a9d4897dc10ef651f3a3995,avalanche,KuCoin,KuCoin 32,exchange,eth-labels+defillama-cex,https://github.com/dawsbot/eth-labels,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0x53f78a071d04224b8e254e243fffc6d9f2f3fa23,avalanche,KuCoin,KuCoin: Hot Wallet 2,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,hot-wallet,scraped,2026-10-01
-0x58a1c909c5ec6cbf9c1df9ab3e9e2301ff707b6b,avalanche,KuCoin,KuCoin 64,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x58a1c909c5ec6cbf9c1df9ab3e9e2301ff707b6b,avalanche,KuCoin,KuCoin 64,exchange,eth-labels+defillama-cex,https://github.com/dawsbot/eth-labels,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0x58edf78281334335effa23101bbe3371b6a36a51,avalanche,KuCoin,KuCoin 20,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x5d9b0341ea8d57f9bf877521fb2f97fc152158b5,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x635308e731a878741bfec299e67f5fd28c7553d9,avalanche,KuCoin,KuCoin 28,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x689c56aef474df92d44a1b70850f808488f9769c,avalanche,KuCoin,KuCoin 2,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x68d1efc18975bd2bb295904470864b1b2b59586e,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x738cf6903e6c4e699d1c2dd9ab8b67fcdb3121ea,avalanche,KuCoin,KuCoin 12,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x7491f26a0fcb459111b3a1db2fbfc4035d096933,avalanche,KuCoin,KuCoin 19,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x77f59b595cac829575e262b4c8bbcb17abadb33a,avalanche,KuCoin,KuCoin 34,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x7b403c20adb5674e31fbbc040945999739a874c8,avalanche,KuCoin,KuCoin: Deposit Funder 12,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
+0x82e4b25d83aab29b3ecea80e8589944583ca8437,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x83c41363cbee0081dab75cb841fa24f3db46627e,avalanche,KuCoin,KuCoin 18,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x88bd4d3e2997371bceefe8d9386c6b5b4de60346,avalanche,KuCoin,KuCoin 14,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x899b5d52671830f567bf43a14684eb14e1f945fe,avalanche,KuCoin,KuCoin 8,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0x8c720d168270f31baa7124598bc1c9c0900e798c,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x9ac5637d295fea4f51e086c329d791cc157b1c84,avalanche,KuCoin,KuCoin 29,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xa152f8bb749c55e9943a3a0a3111d18ee2b3f94e,avalanche,KuCoin,KuCoin 22,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xa1ce37506eadf62d2be3741c644aa52a009d3a8b,avalanche,KuCoin,KuCoin: Deposit Funder 7,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
@@ -4326,7 +4336,7 @@ address,network,entity,label,category,source,source_url,confidence,last_updated,
 0xa649ffc455ac7c5acc1bc35726fce54e25eb59f9,avalanche,KuCoin,KuCoin 36,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xaa99fc695eb1bbfb359fbad718c7c6dafc03a839,avalanche,KuCoin,KuCoin 39,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xb514c67824443868d3a70352398f524ef6af6207,avalanche,KuCoin,KuCoin 67,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
-0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,avalanche,KuCoin,KuCoin 15,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,avalanche,KuCoin,KuCoin 15,exchange,eth-labels+defillama-cex,https://github.com/dawsbot/eth-labels,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0xb9f79fc4b7a2f5fb33493ab5d018db811c9c2f02,avalanche,KuCoin,KuCoin 31,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xbf7aebe0a571cf621f59ad48333a5c75fbf9d5e4,avalanche,KuCoin,KuCoin: Deposit Funder 10,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
 0xc91fbec25f454e1bfc782d215ada56b3007276d0,avalanche,KuCoin,KuCoin: Deposit Funder 8,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
@@ -4350,8 +4360,10 @@ address,network,entity,label,category,source,source_url,confidence,last_updated,
 0xf16e9b0d03470827a95cdfd0cb8a8a3b46969b91,avalanche,KuCoin,KuCoin 9,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xf3a3ae8413e10341a23b9e0d20669009811928db,avalanche,KuCoin,KuCoin: Deposit Funder 14,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,deposit,scraped,2026-10-01
 0xf3f094484ec6901ffc9681bcb808b96bafd0b8a8,avalanche,KuCoin,KuCoin 25,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0xf5c1603357290383dbdc8626ef6e17327e0e9cd1,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0xf8ba3ec49212ca45325a2335a8ab1279770df6c0,avalanche,KuCoin,KuCoin 43,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xf8da05c625a6e601281110cba52b156e714e1dc2,avalanche,KuCoin,KuCoin 37,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
+0xf8f36a4eeba637982c2881a4ec2b7e37b842da00,avalanche,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0xf97deb1c0bb4536ff16617d29e5f4b340fe231df,avalanche,KuCoin,KuCoin 21,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xf9ed457b149ad27fe2ad2eb734482a425fd6faae,avalanche,KuCoin,KuCoin 63,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0xfb6a733bf7ec9ce047c1c5199f18401052eb062d,avalanche,KuCoin,KuCoin 30,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01

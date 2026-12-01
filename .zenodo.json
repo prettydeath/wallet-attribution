@@ -1,7 +1,7 @@
 {
   "title": "wallet-attribution: aggregated, normalized cryptocurrency address labels",
   "upload_type": "dataset",
-  "description": "An aggregated, normalized dataset of attributed cryptocurrency addresses (exchanges, sanctioned entities, hackers, ransomware, scams, mixers, mining pools, gambling, bridges and DeFi protocols) across 48 networks, built entirely from free, public sources and stored as plain CSV and JSON per network. Each record keeps every category its sources assign, the method behind the label (official disclosure, on-chain event, curated list, scraped label) and the date it first appeared; sanctions are verified against the current OFAC SDN list.",
+  "description": "An aggregated, normalized dataset of attributed cryptocurrency addresses (exchanges, sanctioned entities, hackers, ransomware, scams, mixers, mining pools, gambling, bridges and DeFi protocols) across 49 networks, built entirely from free, public sources and stored as plain CSV and JSON per network. It also covers USDT, USDT0 and USDC wallets currently frozen by Tether and Circle on Ethereum, TRON and ten other chains, and addresses seen in public leaks of underground forums (low confidence, address and forum only). Each record keeps every category its sources assign, the method behind the label (official disclosure, on-chain event, curated list, scraped label, leak) and the date it first appeared; sanctions are verified against the current OFAC SDN list.",
   "creators": [
     {
       "name": "prettydeath"
@@ -15,7 +15,9 @@
     "aml",
     "osint",
     "cryptocurrency",
-    "sanctions"
+    "sanctions",
+    "stablecoin-freezes",
+    "underground-forums"
   ],
   "related_identifiers": [
     {

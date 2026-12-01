@@ -4,8 +4,10 @@ title: "wallet-attribution: aggregated, normalized cryptocurrency address labels
 abstract: >-
   An aggregated, normalized dataset of attributed cryptocurrency addresses
   (exchanges, sanctioned entities, hackers, ransomware, scams, mixers, mining
-  pools, gambling, bridges and DeFi protocols) across 48 networks, built from
-  free, public sources and stored as CSV and JSON per network.
+  pools, gambling, bridges and DeFi protocols, stablecoin wallets currently
+  frozen by Tether and Circle, and addresses seen in public leaks of
+  underground forums) across 49 networks, built from free, public sources and
+  stored as CSV and JSON per network.
 type: dataset
 authors:
   - alias: prettydeath

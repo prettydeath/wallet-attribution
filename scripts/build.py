@@ -10,6 +10,7 @@ import csv
 import json
 import os
 import re
+import urllib.parse
 from collections import defaultdict, Counter
 from datetime import datetime, timezone
 
@@ -272,6 +273,7 @@ SOURCE_METHOD = {
     "tether-blacklist": "onchain-event", "circle-blacklist": "onchain-event",
     "graphsense": "curated", "cex-list": "curated", "forta": "curated",
     "mew-ethereum-lists": "curated", "ransomwhere": "curated",
+    "ransomlook": "curated",
     "eth-labels": "scraped", "etherscan-labels": "scraped",
     "forum-leaks": "leak",
 }
@@ -900,6 +902,23 @@ def load_ransomwhere():
     print(f"  ransomwhere: {len(rows)} rows"); return len(rows)
 
 
+def load_ransomlook():
+    """Ransomware wallets RansomLook added itself (its Ransomwhere mirror is
+    skipped at fetch time). Data CC BY 4.0, credited via source_url."""
+    rows = _onchain("ransomlook.json")
+    if rows is None:
+        return 0
+    for r in rows:
+        group = (r.get("group") or "").strip()
+        name = (r.get("family") or "").strip() or group
+        add(r["address"], r.get("network") or "bitcoin", name,
+            f"{name} ransomware" if name else "ransomware payment address",
+            "ransomware", "ransomlook",
+            "https://www.ransomlook.io/crypto/" + urllib.parse.quote(group, safe=""),
+            "medium")
+    print(f"  ransomlook: {len(rows)} rows"); return len(rows)
+
+
 STABLE_EXPLORER = {"ethereum": "https://etherscan.io/address/",
                    "tron": "https://tronscan.org/#/contract/"}
 
@@ -1245,6 +1264,7 @@ def main():
     load_forta()
     load_etherscanlabels()
     load_ransomwhere()
+    load_ransomlook()
     load_stablecoin_blacklists()
     load_forum_leaks()
     load_enriched()

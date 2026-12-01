@@ -377,6 +377,11 @@ address,network,entity,label,category,source,source_url,confidence,last_updated,
 0x85faa6c1f2450b9caea300838981c2e6e120c35c,celo,Gate.io,Gate.io (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0xc882b111a75c0c657fc507c04fbfcd2cc984f071,celo,Gate.io,Gate.io (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0xffeb0f61871acdb4838dfc6d5082f063e738e421,celo,Gate.io,Gate.io (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
+0x17a30350771d02409046a683b18fe1c13ccfc4a8,celo,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
+0x1e32760a3285550278aeafa776e5641bc581c845,celo,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
+0x2933782b5a8d72f2754103d1489614f29bfa4625,celo,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
+0xa5c739df3d8e58ca79a77ec34cfd4d7bea0b8e25,celo,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
+0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,celo,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-12-01
 0x0b73f67a49273fc4b9a65dbd25d7d0918e734e63,celo,bitfinex,Bitfinex 12,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x0cd76cd43992c665fdc2d8ac91b935ca3165e782,celo,bitfinex,Bitfinex 18,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01
 0x0e55c54249f25f70d519b7fb1c20e3331e7ba76d,celo,bitfinex,Bitfinex: Contract 2,exchange,eth-labels,https://github.com/dawsbot/eth-labels,medium,2026-12-01,exchange,,scraped,2026-10-01

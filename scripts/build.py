@@ -1290,6 +1290,8 @@ def main():
     load_forum_leaks()
     load_enriched()
     stats = write_outputs()
+    from render_assets import render       # README badges + charts
+    render()
     print(f"\n✓ {stats['total']} unique (address, network) records")
     print("Networks:", ", ".join(f"{k}={v}" for k, v in
           sorted(stats["by_network"].items(), key=lambda x: -x[1])))

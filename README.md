@@ -1,6 +1,6 @@
 # wallet-attribution
 
-![Addresses](https://img.shields.io/badge/addresses-652%2C623-2ea44f)
+![Addresses](https://img.shields.io/badge/addresses-652%2C731-2ea44f)
 ![Networks](https://img.shields.io/badge/networks-48-1f6feb)
 ![Exchange wallets](https://img.shields.io/badge/exchange%20wallets-383%2C599-e3742f)
 ![Format](https://img.shields.io/badge/format-CSV%20%2B%20JSON-6f42c1)
@@ -65,6 +65,7 @@ known (`method`: official / onchain-event / curated / api / scraped), carries ro
 | **Ransomwhere** | Crowdsourced ransomware payment addresses with family names (Locky, Conti, Ryuk, NetWalker…), via its open export API | ransomware | https://ransomwhe.re |
 | **RansomLook** (CC BY 4.0) | Ransomware wallets RansomLook curates itself, by group (its Ransomwhere mirror is skipped — already loaded directly) | ransomware | https://www.ransomlook.io/crypto |
 | **USDT / USDC blacklists (on-chain)** | Addresses **currently** frozen by Tether (Ethereum + TRON) and Circle (Ethereum), rebuilt from the contracts' own `AddedBlackList`/`RemovedBlackList` and `Blacklisted`/`UnBlacklisted` events — unfreezes are applied | frozen (`confidence: high`) | Tether / Circle contracts |
+| **usdt-freeze-alert** | USDT / USDT0 / USDC **currently** frozen on other chains — Arbitrum, Avalanche, Polygon, Celo, Kaia, Kava, HyperEVM, Plasma, NEAR, Aptos, TON (executed issuer multisig calls) and Solana (frozen token accounts → owner wallet) | frozen (`confidence: high`) | https://github.com/prettydeath/usdt-freeze-alert |
 | **etherscan-labels** (MIT) | Scraped label pages of Etherscan, BscScan, Polygonscan, Arbiscan, Optimism, Snowtrace, FtmScan | all categories | https://github.com/brianleect/etherscan-labels |
 | **Forum leaks** | Addresses found in publicly leaked databases of underground forums (BHF, Nulled, Cracked, OGUsers, Breached, Legalizer, xss.is, omerta.cc deposit addresses, …). Address + forum only — no usernames or message text; checksum-validated and kept only with on-chain activity | underground-mention (`confidence: low`, never overrides another category) | [schema.md](schema.md#forum-leaks) |
 

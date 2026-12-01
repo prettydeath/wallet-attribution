@@ -255,6 +255,69 @@ def ransomlook():
     return rows
 
 
+# Executed USDT / USDT0 / USDC freezes on chains beyond Ethereum and TRON,
+# taken from the usdt-freeze-alert database (multisig proposals executed
+# on-chain; Solana freezes from token-program instructions). Ethereum and TRON
+# are rebuilt above from the contracts' own events, so they are skipped here.
+FREEZE_DB = ("https://github.com/prettydeath/usdt-freeze-alert/releases/"
+             "download/data-latest/freezewatch.sqlite.gz")
+FREEZE_CHAINS = {   # their chain key -> (network, token)
+    "arb1": ("arbitrum", "USDT0"), "arb_usdt": ("arbitrum", "USDT"),
+    "avax": ("avalanche", "USDT"), "pol": ("polygon", "USDT0"),
+    "celo": ("celo", "USDT"), "kaia": ("klaytn", "USDT"),
+    "kava": ("kava", "USDT"), "hyper": ("hyperliquid", "USDT0"),
+    "plasma": ("plasma", "USDT0"), "near": ("near", "USDT"),
+    "aptos": ("aptos", "USDT"), "ton": ("ton", "USDT"),
+}
+FREEZE_ON = {"addToBlockedList", "addBlackList", "freeze_accounts", "freeze_wallet"}
+FREEZE_OFF = {"removeFromBlockedList", "removeBlackList", "unfreeze_accounts",
+              "unfreeze_wallet"}
+
+
+def freeze_alert():
+    import gzip
+    import shutil
+    import sqlite3
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        db = os.path.join(tmp, "freezewatch.sqlite")
+        req = urllib.request.Request(FREEZE_DB, headers=UA)
+        with urllib.request.urlopen(req, timeout=300) as r, \
+                gzip.open(r) as gz, open(db, "wb") as out:
+            shutil.copyfileobj(gz, out)
+        con = sqlite3.connect(db)
+        fns = ",".join("?" * len(FREEZE_ON | FREEZE_OFF))
+        state = {}
+        for chain, fn, target, ts, tx in con.execute(
+                f"SELECT chain, function, target, executed_at, exec_tx "
+                f"FROM proposals WHERE executed = 1 AND function IN ({fns}) "
+                f"AND target IS NOT NULL ORDER BY executed_at",
+                sorted(FREEZE_ON | FREEZE_OFF)):
+            if chain in FREEZE_CHAINS:
+                state[(chain, target)] = (fn in FREEZE_ON, ts, tx)
+        rows = []
+        for (chain, target), (frozen, ts, tx) in state.items():
+            if frozen:
+                net, token = FREEZE_CHAINS[chain]
+                rows.append({"address": target, "network": net, "token": token,
+                             "issuer": "Tether", "frozen_at": ts, "tx": tx})
+        sol = {}
+        for src, subject, owner, action, ts, tx in con.execute(
+                "SELECT source, subject, owner, action, ts, tx_hash FROM freezes "
+                "WHERE source IN ('sol_usdc', 'sol_usdt') ORDER BY ts"):
+            sol[(src, subject)] = (action == "freeze", owner or subject, ts, tx)
+        for (src, _), (frozen, owner, ts, tx) in sol.items():
+            if frozen:
+                usdc = src == "sol_usdc"
+                rows.append({"address": owner, "network": "solana",
+                             "token": "USDC" if usdc else "USDT",
+                             "issuer": "Circle" if usdc else "Tether",
+                             "frozen_at": ts, "tx": tx})
+        con.close()
+    print(f"  freeze-alert: {len(rows)} currently frozen beyond ETH/TRON")
+    return rows
+
+
 def save(name, rows):
     rows.sort(key=lambda r: (r["network"], r["address"]))
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
@@ -271,6 +334,7 @@ def main():
     ok = True
     for name, fn in (("ransomwhere.json", ransomwhere),
                      ("ransomlook.json", ransomlook),
+                     ("freeze_alert.json", freeze_alert),
                      ("stablecoin_blacklists.json",
                       lambda: evm_blacklists() + tron_blacklist())):
         try:

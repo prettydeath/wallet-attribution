@@ -265,10 +265,6 @@ pytest -q tests
 
 </details>
 
-## Used by
-
-[wallet-risk-intel](https://github.com/lethanhlam2794/wallet-risk-intel) · [aml-checker](https://github.com/Asapsobi/aml-checker-v1) · [RANKR](https://github.com/wlylabs/RANKR) · [bitcoin-address-labels](https://github.com/sorukumar/bitcoin-address-labels) · [LEDGERHUNT](https://github.com/Wh0mever/LEDGERHUNT-CRYPTO) · [usdt-freeze-alert](https://github.com/prettydeath/usdt-freeze-alert) · [drainer-watch](https://github.com/prettydeath/drainer-watch)
-
 ## Citing
 
 See [`CITATION.cff`](CITATION.cff). Dated GitHub releases are set up for Zenodo archiving (a DOI per release under one concept DOI).

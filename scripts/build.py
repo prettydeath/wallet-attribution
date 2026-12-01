@@ -501,7 +501,7 @@ DL_CHAIN = {
 EVM_SLUGS = {"ethereum", "bsc", "polygon", "arbitrum", "optimism", "avalanche",
              "base", "celo", "gnosis", "fantom", "zksync", "metis", "kava",
              "cronos", "core", "klaytn", "kcc", "linea", "sonic",
-             "hyperliquid", "ethereum-classic"}
+             "hyperliquid", "ethereum-classic", "plasma"}
 # Exchange CEX project folders present in DefiLlama-Adapters -> display name
 DL_CEX_FOLDERS = {
     "binance": "Binance", "bitfinex": "Bitfinex", "bitget": "Bitget",
@@ -937,6 +937,26 @@ def load_stablecoin_blacklists():
     print(f"  stablecoin-blacklists: {len(rows)} rows"); return len(rows)
 
 
+FREEZE_ALERT_URL = "https://prettydeath.github.io/usdt-freeze-alert/"
+
+
+def load_freeze_alert():
+    """USDT / USDT0 / USDC currently frozen on chains beyond Ethereum and TRON
+    (Arbitrum, Avalanche, Polygon, Celo, Kaia, Kava, HyperEVM, Plasma, NEAR,
+    Aptos, TON, Solana): executed issuer multisig calls and token-program
+    freezes collected by usdt-freeze-alert."""
+    rows = _onchain("freeze_alert.json")
+    if rows is None:
+        return 0
+    for r in rows:
+        label = f"{r['token']} frozen by {r['issuer']}"
+        if r["network"] == "solana":
+            label += " (token account owner)"
+        add(r["address"], r["network"], "", label, "frozen",
+            f"{r['issuer'].lower()}-blacklist", FREEZE_ALERT_URL, "high")
+    print(f"  freeze-alert: {len(rows)} rows"); return len(rows)
+
+
 # --- 10) public leaks of underground forums (inputs/forum_wallets.csv) ------
 # Addresses found in leaked databases of underground forums. Only the fact
 # "this address appears on forum X" is kept - no usernames, no message text.
@@ -1266,6 +1286,7 @@ def main():
     load_ransomwhere()
     load_ransomlook()
     load_stablecoin_blacklists()
+    load_freeze_alert()
     load_forum_leaks()
     load_enriched()
     stats = write_outputs()

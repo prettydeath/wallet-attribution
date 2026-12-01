@@ -57,7 +57,7 @@ and `source = cex-list+eth-labels`.
 | `scam` | Phishing, fraud, ponzi, sextortion-spam, dark-list addresses. | mew, forta, graphsense, eth-labels |
 | `darknet` | Darknet markets (e.g. seized Silk Road wallets). | defillama |
 | `extremism` | Donation addresses of extremist groups. | graphsense |
-| `frozen` | Blacklisted by a stablecoin issuer (USDT/USDC) / "Blocked" on Etherscan. Records with source `tether-blacklist` / `circle-blacklist` are the **current** on-chain state (`high`); others are older label snapshots and may since have been unfrozen. | tether-/circle-blacklist, graphsense, eth-labels |
+| `frozen` | Blacklisted by a stablecoin issuer (USDT/USDC) / "Blocked" on Etherscan. Records with source `tether-blacklist` / `circle-blacklist` are the **current** on-chain state (`high`); others are older label snapshots and may since have been unfrozen. | tether-/circle-blacklist (contract events on ETH/TRON; usdt-freeze-alert on other chains), graphsense, eth-labels |
 | `exchange` | Centralised-exchange hot/cold/deposit wallets (Binance, Coinbase, OKX…). | defillama, cex-list, eth-labels, graphsense |
 | `mixer` | Mixers and CoinJoin coordinators/outputs (Tornado.Cash, Wasabi, Samourai…). | graphsense, eth-labels |
 | `gambling` | Online casinos, dice and betting contracts. | graphsense, eth-labels |

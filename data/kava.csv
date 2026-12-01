@@ -4,3 +4,4 @@ address,network,entity,label,category,source,source_url,confidence,last_updated,
 0x1dd9319a115d36bd0f71c276844f67171678e17b,kava,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0xd6216fc19db775df9774a6e33526131da7d19a2c,kava,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
 0xfb6a733bf7ec9ce047c1c5199f18401052eb062d,kava,KuCoin,KuCoin (proof-of-reserves),exchange,defillama-cex,https://github.com/DefiLlama/DefiLlama-Adapters,high,2026-12-01,exchange,proof-of-reserves,official,2026-10-01
+0xa5909ad013ce95a9c684c90caf069ef92bf26827,kava,,USDT frozen by Tether,frozen,tether-blacklist,https://prettydeath.github.io/usdt-freeze-alert/,high,2026-12-01,frozen,frozen-current,onchain-event,2026-12-01

@@ -348,3 +348,24 @@ def test_ransomlook_own_addresses(tmp_path, monkeypatch):
     assert r["source_url"] == "https://www.ransomlook.io/crypto/shadowbyt3%24"
     b = final("bc1q0atx8akuccr0xctgt4yq4suwfl58kca0h2m5w3", "bitcoin")
     assert b["label"] == "BlackWater ransomware"
+
+
+def test_freeze_alert_other_chains(tmp_path, monkeypatch):
+    (tmp_path / "onchain").mkdir()
+    (tmp_path / "onchain" / "freeze_alert.json").write_text(json.dumps([
+        {"address": "0xa8ba80e21271742f94bbc2e9937b9b94b6aed1b4",
+         "network": "avalanche", "token": "USDT", "issuer": "Tether",
+         "frozen_at": "2022-09-18T09:36:27Z", "tx": "0x1"},
+        {"address": "Aw6YNM6EZMpAUtEi3HJK75DBP6UAa2U4natSnVtKBiMU",
+         "network": "solana", "token": "USDC", "issuer": "Circle",
+         "frozen_at": "2026-11-07T01:40:37Z", "tx": "s"},
+    ]), encoding="utf-8")
+    monkeypatch.setattr(build, "SRC", str(tmp_path))
+    assert build.load_freeze_alert() == 2
+    r = final("0xa8ba80e21271742f94bbc2e9937b9b94b6aed1b4", "avalanche")
+    assert r["category"] == "frozen" and r["confidence"] == "high"
+    assert r["method"] == "onchain-event" and "frozen-current" in r["tags"]
+    assert r["label"] == "USDT frozen by Tether"
+    s = final("Aw6YNM6EZMpAUtEi3HJK75DBP6UAa2U4natSnVtKBiMU", "solana")
+    assert s["source"] == "circle-blacklist"
+    assert s["label"] == "USDC frozen by Circle (token account owner)"

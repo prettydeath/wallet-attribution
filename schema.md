@@ -17,7 +17,7 @@ were added in November 2026 and are appended at the end, so positional readers k
 | `last_updated` | string | ISO date the record was (re)built.                                          |
 | `categories`   | string | Every category any source gave the address, most severe first, `;`-separated (e.g. `frozen;exchange`). `category` is the first one. |
 | `tags`         | string | `;`-separated qualifiers — see *Tags* below.                                 |
-| `method`       | string | How the strongest source behind `category` knows it: `official` (OFAC list, exchange's own proof-of-reserves disclosure), `onchain-event` (stablecoin blacklist events), `curated` (GraphSense, Forta, cex-list, MEW, Ransomwhere), `api` (enrich.py providers), `scraped` (explorer label pages), `leak` (public leaks of underground forums). |
+| `method`       | string | How the strongest source behind `category` knows it: `official` (OFAC list, exchange's own proof-of-reserves disclosure), `onchain-event` (stablecoin blacklist events), `curated` (GraphSense, Forta, cex-list, MEW, Ransomwhere, RansomLook), `api` (enrich.py providers), `scraped` (explorer label pages), `leak` (public leaks of underground forums). |
 | `first_seen`   | string | ISO date of the first build that contained the record. Records present before the schema change carry their last build date before it (`2026-10-01`). |
 
 ## Uniqueness & merge rules
@@ -52,7 +52,7 @@ and `source = cex-list+eth-labels`.
 |----------|---------|--------------|
 | `sanctioned` | On the US OFAC SDN list (or tagged "OFAC Blocked"). | ofac-sdn, graphsense, eth-labels |
 | `terrorism` | Terrorism-financing campaigns (e.g. US forfeiture of al-Qaeda wallets). | graphsense |
-| `ransomware` | Ransom payment addresses (Locky, Ryuk, …). | ransomwhere, graphsense |
+| `ransomware` | Ransom payment addresses (Locky, Ryuk, …). | ransomwhere, ransomlook, graphsense |
 | `hack` | Exploiters, heist wallets, drainers, attributed state hackers (Lazarus / DPRK). | eth-labels, forta, graphsense, defillama |
 | `scam` | Phishing, fraud, ponzi, sextortion-spam, dark-list addresses. | mew, forta, graphsense, eth-labels |
 | `darknet` | Darknet markets (e.g. seized Silk Road wallets). | defillama |

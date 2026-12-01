@@ -231,6 +231,30 @@ def ransomwhere():
             for r in rows]
 
 
+RANSOMLOOK = "https://www.ransomlook.io"
+
+
+def ransomlook():
+    """Ransomware wallets curated by RansomLook (CC BY 4.0). Almost all of
+    them mirror Ransomwhere, which is loaded directly, so only the addresses
+    RansomLook added itself are kept."""
+    groups = [g["name"] for g in get_json(f"{RANSOMLOOK}/api/crypto")]
+    rows = []
+    for name in groups:
+        d = get_json(f"{RANSOMLOOK}/api/crypto/{urllib.parse.quote(name, safe='')}")
+        for chain, lst in (d.get("by_chain") or {}).items():
+            for a in lst:
+                if (a.get("source") or "").lower() == "ransomwhe.re":
+                    continue
+                rows.append({"address": a["address"],
+                             "network": a.get("blockchain") or chain,
+                             "group": d.get("group") or name,
+                             "family": a.get("family") or ""})
+        time.sleep(0.3)
+    print(f"  ransomlook: {len(groups)} groups, {len(rows)} own addresses")
+    return rows
+
+
 def save(name, rows):
     rows.sort(key=lambda r: (r["network"], r["address"]))
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
@@ -246,6 +270,7 @@ def main():
           f"{'Etherscan' if KEY else 'Blockscout, keyless'})...")
     ok = True
     for name, fn in (("ransomwhere.json", ransomwhere),
+                     ("ransomlook.json", ransomlook),
                      ("stablecoin_blacklists.json",
                       lambda: evm_blacklists() + tron_blacklist())):
         try:

@@ -330,3 +330,21 @@ def test_forum_mention_does_not_replace_named_entity(tmp_path, monkeypatch):
     assert r["category"] == "entity" and r["label"] == "Chainlink: LINK Token"
     assert r["categories"] == "entity;underground-mention"
     assert "forum:breached.vc" in r["tags"]
+
+
+def test_ransomlook_own_addresses(tmp_path, monkeypatch):
+    (tmp_path / "onchain").mkdir()
+    (tmp_path / "onchain" / "ransomlook.json").write_text(json.dumps([
+        {"address": "0xD9E1D84369bf37Cdf06290846C95800e68A4Ff61",
+         "network": "ethereum", "group": "shadowbyt3$", "family": ""},
+        {"address": "bc1q0atx8akuccr0xctgt4yq4suwfl58kca0h2m5w3",
+         "network": "bitcoin", "group": "blackwater", "family": "BlackWater"},
+    ]), encoding="utf-8")
+    monkeypatch.setattr(build, "SRC", str(tmp_path))
+    assert build.load_ransomlook() == 2
+    r = final("0xD9E1D84369bf37Cdf06290846C95800e68A4Ff61")
+    assert r["category"] == "ransomware" and r["method"] == "curated"
+    assert r["entity"] == "shadowbyt3$"
+    assert r["source_url"] == "https://www.ransomlook.io/crypto/shadowbyt3%24"
+    b = final("bc1q0atx8akuccr0xctgt4yq4suwfl58kca0h2m5w3", "bitcoin")
+    assert b["label"] == "BlackWater ransomware"

@@ -1,3 +1,3 @@
 address,network,entity,label,category,source,source_url,confidence,last_updated,categories,tags,method,first_seen
-0x387653230ee96d753cfd61153429c98451bdcea8,plasma,,USDT0 frozen by Tether,frozen,tether-blacklist,https://prettydeath.github.io/usdt-freeze-alert/,high,2026-12-01,frozen,frozen-current,onchain-event,2026-12-01
-0x72bb402246a9d3b96b5eccb846d3d51c2b9f2bf2,plasma,,USDT0 frozen by Tether,frozen,tether-blacklist,https://prettydeath.github.io/usdt-freeze-alert/,high,2026-12-01,frozen,frozen-current,onchain-event,2026-12-01
+0x387653230ee96d753cfd61153429c98451bdcea8,plasma,,USDT0 frozen by Tether,frozen,tether-blacklist,https://prettydeath.github.io/usdt-freeze-alert/,high,2026-12-07,frozen,frozen-current,onchain-event,2026-12-01
+0x72bb402246a9d3b96b5eccb846d3d51c2b9f2bf2,plasma,,USDT0 frozen by Tether,frozen,tether-blacklist,https://prettydeath.github.io/usdt-freeze-alert/,high,2026-12-07,frozen,frozen-current,onchain-event,2026-12-01

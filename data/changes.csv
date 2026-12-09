@@ -1,227 +1,125 @@
 date,change,address,network,old_category,new_category,entity,label,source
-2026-12-01,removed,TDHkXgDHEiK5WhaKTccJenZKRyUMTxoREx,tron,exchange,,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,removed,TDyR4wBeodpigiKmnwyBQC8UfsCH1T25XF,tron,exchange,,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,removed,THhVZfr2Q4J3spWK84Je4ALiFyrnnSq6nN,tron,exchange,,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,removed,TN1K2zNVA399AHbp51yyPPfjaD9JNLfQpo,tron,exchange,,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,removed,TUt2HuZFZvXAMmF9uh7BqujvMXsZ4F1pif,tron,exchange,,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,removed,TZJNuEg5VaYLR9kdQfjj7WE6jh4vt9JMp2,tron,exchange,,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,3CIPOIS4KLKSA3XOCIRKX2TVUJ2V3F5A4P525VGMFCPGN7QFKDDYUABYOY,algorand,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,T7UJYD2LY7JDRVMEYMSZLMICTFZIUR3NDG3KFTFTEFQBLVCNNQXXALU7ZE,algorand,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,VRMYO3NMIQSYZZPLMIL4RRC6GTKGPGTE5N52LJ3VNUNHE64BPFZJUYGBBM,algorand,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,W2UJN6OSBIKS6KZSUWAEEUTVIFE6Z7WWQU2EX5NGXQL6HFJCTWQG57DKZM,algorand,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,14cfiN47RHaKnMiW77pATFmjTpBijv8SzKgRgv7Ct1QmA8cA,aptos,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,5FgNa2o3ZWJrLphz9UmAK6wacCC53caJupwwXd7rKvPEyksF,aptos,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,ZYy1Km8LjwxZejpdnDHLm6rhEuC1qH3w2T5mLKiCHPCZoAA,aptos,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x7cBb29a07D63853EC09B84b41B6525354b2771b6,arbitrum,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0x14122052dcc241a94d547a363392033640165663,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x220c2d49baa852bb884b97b09b07a6fe724f8e6d,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2c1ef88eb06a617b14d0c30248543004748da672,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x38285671612d6f0ef7c3483f500d39fa71d66a1c,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x4413e5043d4dc332b28cf80ada3d18dd2a1c5ebd,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x4c7e754f2276af250e4f622ea5a72985e37df0c9,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x5d9b0341ea8d57f9bf877521fb2f97fc152158b5,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x68d1efc18975bd2bb295904470864b1b2b59586e,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x82e4b25d83aab29b3ecea80e8589944583ca8437,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x8c720d168270f31baa7124598bc1c9c0900e798c,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xf5c1603357290383dbdc8626ef6e17327e0e9cd1,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xf8f36a4eeba637982c2881a4ec2b7e37b842da00,avalanche,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,bc1qqvh272ufc4mnpdhlruk09d24wq6fc72m683ey9,bitcoin,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,0x24E17e780cE976536eC7ba2F033C1535BD0D9337,bsc,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2d964ee844c35a72c6a9d498d54c8a9910cf6914,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x32f29dc6d8da9d264f2f4ee270bafb5321e1f224,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x46d85c2e20c4eaa7f60c5e64f8134091cb1b9679,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x635308e731a878741bfec299e67f5fd28c7553d9,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x7b403c20adb5674e31fbbc040945999739a874c8,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x7cBb29a07D63853EC09B84b41B6525354b2771b6,bsc,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0xcded3bb9d2dc98f6e4e772095b48051acfb84df9,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xdc1ffc87ec47736d6211295d7468e335d226b2b8,bsc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,addr1qxnu2g740my0f0k7g9fvmcfhp0q24gxwxmng97njernasd2f0z5l064c94kzhxwnvlhd88rtaaeewe3ulaqqwx36eq5sg4ezxv,cardano,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,addr1qywgh46dqu7lq6mp5c6tzldpmzj6uwx335ydrpq8k7rru4q6yhkfqn5pc9f3z76e4cr64e5mf98aaeht6zwf8xl2nc9qr66sqg,cardano,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x17a30350771d02409046a683b18fe1c13ccfc4a8,celo,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x1e32760a3285550278aeafa776e5641bc581c845,celo,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,celo,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xa5c739df3d8e58ca79a77ec34cfd4d7bea0b8e25,celo,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,celo,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,7UU2TWnsSr4BQvPE3ARdzHiYA8GsfXJ1dV,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,7cKSWUMGAAt2jLN19WKskb92TUZ5gqEkMW,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,7k3jd6bjB7MrUetyoNH5mACspUTfu9tMfX,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,DsYUjT7d83oQTdMTTc9KpcHJkDd392pqi7g,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,Dsd9B1PvFteME2kfADfNyGtksLxuVpZ12ay,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,XcyX5zusdQcLgcB984nMrHKuNBck7RZHtY,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,XpKrCFXtEezuWD4NT2qZajxVPnhJkhdEiE,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,XvkxruHxW7pyHauVyfMakD6HWTECPLP1qv,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos15jcsvlsh7wpegkv4eaypxv30zmwn07g54u96ww,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1605flsh03s9gkep660797z30m49le90ypgvd3a,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1epr6n0xr4z9tjlh5z04nec9hs9rwrtclpqxy2f,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1nx33kngg9e4w50zl623wc8zp2gwfvnlrqjsylt,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1qml5yxnfgdhcywp2w2lpvuj9fazzeylg2gdaeq,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1uer4mwcq2vlt8l23ncwyjj70mug5pzx82cvlyw,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1xam9ddvyj9fxertqq5kg2avdum882pqzrlmgzm,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,cosmos1zysr0j5j4cawn05mxw8xhesjq0fl599mej6ncg,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,dydx10fjf0cutvhexg78g8pd4ufppe6fggchwptvdhs,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,dydx10hda3xyelp2js0am8z6xaeu2ut4lgndppwl4ha,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,dydx1fwupmm5uh7qnvnlnjyq462ynfnkz9tw8s3ldl0,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,dydx1h9umhaefhu3k4dvrynyjf2mcz33fhdxsmfx2cc,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,dydx1m0p3yg04c9tx8s490xtcvd0ywwn7q2uxlu8ugd,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,dydx1sdtq905q4apjvjue5te0chefdzdj8q40wgkdjy,cosmos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,9rgFNXJnwN9Zfq1EU7z9gMDDTQMXjarFoA,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,9y6mxqRstcQ9pdFupqwFGGajEEsq8BxtwK,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,AEwDT5YDwbx7wNGddDc9hWXyFamkpz1PRw,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,DAXQys85qfyeccsQY3zoseQGDHp31rvMQQ,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,DEZpQPv5E9fPQhZDVuWtL2aB3y2e1iojiR,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,DEthb6RcyXPRwhfzWhmE3FngsXzctSHxkT,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,DN5Hp2kCkvCsdwr5SPmwHpiJgjKnC5wcT7,dogecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x044f8A217ed77f89f6Cf2081fB10338Ce44fEee9,ethereum,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,0x0b96F5A83F210181795cd4C63FFC00604ae207ff,ethereum,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x4dd41d72d53a7ccc240a00017673996e734b2f7f,ethereum,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0x7cBb29a07D63853EC09B84b41B6525354b2771b6,ethereum,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0xFeBF3D13f88B613441B85519A7101dF0b6b41C89,ethereum,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x0e6d0c14f90cf7f3e3559cdf1f7652b8cd4cf503,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x22dc53fc2ed383e4bf849b1054f1b86c127fde3e,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x5fd02ec3949dab9965f91cca6dcd5a1b8b846b10,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x69caf8339852cc43198dcebbe64d2cd72f1e1a72,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x761fff168e8eb498b0df381240c2f3178a043903,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x88bd4d3e2997371bceefe8d9386c6b5b4de60346,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xa55b695fc61da177fafd81986be2998df2049561,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xa649ffc455ac7c5acc1bc35726fce54e25eb59f9,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xa7ef184c8095ee633d508fa36dc3f43012a0e87d,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xb5560ce9d76590165e21035cbd982d50a25ce45a,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd6216fc19db775df9774a6e33526131da7d19a2c,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xeaafa733f774fbdd8776ba8fac6cc79eb0cb497c,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xf9ed457b149ad27fe2ad2eb734482a425fd6faae,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xfa63926440fb35fe899cd433a0456230de2cf0fa,ethereum-classic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x156fdf14cdb80c9623b5eb06a164a799aa719119,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2db219b373f3513d3bedc49bbf73e0bfaa07eba7,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x628b72cceb9df77e8a845aa35a7d75ca4b0ec6c4,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x716bd8d3337972db99995dda5c4b34d954a61d95,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x9b54d815deb1d4eb3fc2e564277c061b9cb7fddd,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xbadb123089fe03787f907a9ffea7707278bd61f0,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd0a8fc7f6e08691b39bea04ac01538d4c9eaaa91,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd18d7ec1c12b8a88f1cc3c7d7b7f4af6f8a94e4a,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd6e34467c052563cd773ad20ad36be7b61f96e90,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xf447ff9a69a5df096669a4369d43ecf2a2ed45ac,hyperliquid,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x168f3952620abdb1074cf0f23caab7bc9a1c0a3e,kava,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x1e427a44864acee6bac9b1b56235a7a0aac755a8,kava,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,kava,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2db219b373f3513d3bedc49bbf73e0bfaa07eba7,kava,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x17a30350771d02409046a683b18fe1c13ccfc4a8,kcc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,kcc,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,klaytn,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x8f644e25016077d0552d31288d45ae47de0813b6,klaytn,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc1cd6702480632349d6e9da4c3d4a13e1a65b972,klaytn,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc1fecb8bd82bceef9d2b55fee5f4e0e644ea2e9a,klaytn,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,linea,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x5a7899599709686e38e65a5e94aadf9edf40e57a,linea,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x66147b98457f3ccf04eb00eefbf88c7b21b24a9c,linea,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0xe73d4b73eff834fef9a0276298c996c5f3b08274,linea,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,MDvws4C5uM1r6QBbJDj9y7yhhEhR4SF6t5,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,MJQXeUK6vdzwmPiCCjpcbaEJggkJrMBHNw,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,MPHYdgqmdxn3au7SCDuEEKc1Bh4ba24bmN,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,MV1mxEj3zh1kuFcPE4JZCUCSki4eH3SLwL,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,ltc1q902mja788zak65ev9qw8zre7fnrj6rvc0z8yme,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,ltc1qv7wsvsmx6tqxjz9l750n0pj524na4lmqrjhyz9,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,ltc1qwuz760c95wq5faj0z0dtdy6j2mvt6z2hmuretl,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,mantra10xx0vxfmfwkndrghtp3src0xv2tfdmfqzdmzhg,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,mantra18wpvqfu9g0n8x3ysu72fcdtwz025tvg7jt6cax,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,mantra1am0v3rtkf7c4z9fsptapu26wy0w3cm468kp5k2,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,mantra1jvs3gf3ym28w7pt6mgdjfcyq9c7mc7z6zmytju,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,mantra1z6wlzxmga6esclstc08uj5gz22q9keh6zzw3sv,litecoin,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x151a38d1cbbd06656c01d15d40c6c99d68ea0624,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x17a30350771d02409046a683b18fe1c13ccfc4a8,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x1f083d6648a5d8e10bde3d3c4a864f7449e82915,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2403384a45edc33582ca845867828f2394987bde,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2677c4c8757da1857cc7cc4071e0e0dd32ccb975,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x40c1d64abc82a57c744bc501a9e1ed6053723d4e,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x48d61d92e23c22a77131558470716831346d92d7,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x52f107c0d956c0e417dd8814455984c45cfe1a18,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x706145b9639e4f3d5cf8b851ec36fdfda103579e,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x88d25c861938a91af4ad57ad964a8fcc6c6351d3,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x99594065a27ce2905fef66d12dc09ea41e364f9e,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xbc7dbbd20b5416967bcea28bf4f09d4c66107175,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc519c75cf9de75311e6797cb3a3c641a01bdb1d5,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc5d17e2ce4f4abf69b4459a76c29b53039ddd3af,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc9586c986649c3b5722724a239965b4bdd92744e,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc968424cc26ba4e4a72f5754b17dac2474e42a6c,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd0a1f16bf2010985d861671293420d61f1d9130a,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd25b428933ee92223e54fa53fbc87c7079efa5cd,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xdb2ac3b16f3877b478ad0bfb3d265d9c9be3f254,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xdb8aeaaca68689bdbb78419810788a3efc596e53,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xe11aea8b65b5b8b381fde8131b074fc6cf7c60cc,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xe7f7f1e591c198a394335a4905d931457faf9332,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xeb98a1e0059c89bf5938e87b14c6cc92269feadc,metis,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,erd15ku2r2j6smlwumftumlpw0mfpqxy32wyt4ewxzyhs3ugsjee8stq2xh84e,multiversx,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,erd1nl5fcr6tclfr34vycvjetvgzn9eg53mdrxm29n9ny9spt4zddshs73yd0p,multiversx,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,erd1ty4pvmjtl3mnsjvnsxgcpedd08fsn83f05tu0v5j23wnfce9p86snlkdyy,multiversx,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,403c128749a4cec73405adff535426c783ee65b1a2e4eac4965d0ae81ce51413,near,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,9fe89c0f4bc7d238d584c32595b10299728a476d19b6a2ccb3216015d44d6c2f,near,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,oasis1qqvzwa6ng59mhqv04txhqw3wewmrd2gh0g9nqvap,near,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,optimism,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,optimism,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc1274c580c5653cdf8246695c2e0112492a99d6f,optimism,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,14cfiN47RHaKnMiW77pATFmjTpBijv8SzKgRgv7Ct1QmA8cA,polkadot,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x17a30350771d02409046a683b18fe1c13ccfc4a8,polygon,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x515b4F28F17a3558695e744bCCB8CB84FbFaf899,polygon,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,0x9ac5637d295fea4f51e086c329d791cc157b1c84,polygon,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,polygon,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd6216fc19db775df9774a6e33526131da7d19a2c,polygon,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xe58c8d45477d894bb9a1501bb0d0a32af8419eda,polygon,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xfe5bf6a8beb26d9cfbce4c5ad3fec8ea844b5bc9,polygon,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,B6mPsnnuF8Kg5MxLLcGh5SheLkL1X8XFr4xjBSkud9ZM,solana,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA,solana,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x17a30350771d02409046a683b18fe1c13ccfc4a8,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2677c4c8757da1857cc7cc4071e0e0dd32ccb975,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x48db238b9ceb0a030ad8c0b8ac159cf4565fe586,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x5ba37d2e7fc5e408726a29c7373d5eb0e7095bb0,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x7989056f8d7572548718ad9ed948ca6b32fa7255,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x86f015821e62e954d75786bf19de585dcf9cf2d9,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0x89611a78176571bad8081159a2e048f91cf7ac83,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xa88efc5803b68fc619267bd300feeb777728cbcc,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc02b236723c8d4883804fc961db3740c7d562947,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xc88b2bd041809a79abbecd04037f3c0570cffb1e,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd6216fc19db775df9774a6e33526131da7d19a2c,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd6cfb64017339cb97c4b931586da506854826661,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xe66ed8d0709f6a3481b40293b03c9512464c2481,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xe8f41d2b3ef5216db410ddefdeeec6fcb20fcaff,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xfad35b5b1fc6733c78a0899623dd5951bf35b8e3,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xfb5b76d76d11a88497cc58d539e384c8a7a5748c,sonic,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,t1YQV51DKzKP63xJcynXuRfryMjfmgTJ7Jc,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,t1YjihZAttWbUQJYGgwhEvdGJLbTVcVGGez,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,t1f4ohjSbYLpXHGMVs5hyPrNXkU8aCaRXf4,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,t3U4CFPtnLoAjL9fSsQE2PMc49RAGbmfn5n,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,thor13zye660dphuvcnuwwwjwcdx9mz83peteek7s75,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,thor17nswsvke389v582ec9navcpyylfdssds67u6ul,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,thor1q4p5gq9xp52jyqma0tvgn5dt47trs8um8zcr35,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,thor1vm7duapvw48hcat699858sykmsk9dxltjdqyly,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,thor1xngk03ck0u960nlepy9256e0q7r7l43mnd5thk,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,tz1Q7RpsRvbozbY5zuhv5AaXuoqeXrcFAtgF,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,tz1bysy7fby4rdaptXPYc7XP3C7EpqVVVWo5,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,tz1csYsqZ6Bp3PFuuPvd1kSdtw7zNM2TWhbQ,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,tz1fydt3ABnDwzvP48214yVLAkGhSyvydBDw,tezos,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,xion1gfv29l274e8dy9dkur6aqh9ert96gfxqwdexp0,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,zig1455xp0cwksuug8jclrajrt3x0yzf6v08dpx0nf,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,zig1lg7n0dh387mcv8zvhyyuaha4dm47fnq34vpz40,tezos,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0:49e7838ee420b32591abf09335187e164acf1a9d8fda1d2d43fb106ad55b4433,ton,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,EQA7hl8xdtMpwYKAuzZHei7OSnJpVaznO7JwFLVYjY4At9Ol,ton,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,EQBbQJe23kk5H77ruxpwPNbnZRArUiWTNt8Qorqti_ICFdsi,ton,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,TAS4yce3Jh5Rrk94SrViMq9mER3NXkqUXi,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,TDcgiw8HxnhHEhwPf7PYu5RUMpP7EygAXr,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,TFmCzjvmDN3Juk5VbLPctbZ3gx2ziK8ui4,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,TG3NXULKi8WVUFtw7Lg7RM6ahGyvY5mhC2,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,THgxDnzzGJYhZXnKKXm6cg1594vhLzmTGx,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,THoW5StbzYdfhh9XUopYYhPJbJWJehoCjo,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,TKDQfaPfJ4crtk8hSz4N4zwefb5ApYf8y5,tron,,exchange,WEEX,WEEX (proof-of-reserves),defillama-cex
-2026-12-01,added,TRLEKU5ySBEoCSAFUuzYyZN5wxbx2Ho2jt,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,TRkR8FnSr18tdd1cTXPVhvAUwqLyXFfFtw,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,TVUuCWs6mUVvMrB527mVspe6nfh4nUdDWR,tron,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-01,added,rsf5FAyMDnTiA5Rm63xvEKnSy5MxHUnZvA,xrp,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,GBzEM8vBsKn6UXRvBaDD4JaknUJrHPVNCngvHPooibjivdk,zilliqa,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-01,added,0x2933782b5a8d72f2754103d1489614f29bfa4625,zksync,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd6216fc19db775df9774a6e33526131da7d19a2c,zksync,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xd65103d6a92a591bab6919bb02f945f1316a5e9f,zksync,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
-2026-12-01,added,0xf3977e6307eb0220e7ea9c54bc557136a49b19af,zksync,,exchange,KuCoin,KuCoin (proof-of-reserves),defillama-cex
+2026-12-07,removed,TB21WFoMPXndDq75BFncqHem2RYQZHxtgz,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,removed,TBozFUDXh7CPfTKZjndVua2ppd85AA3FEf,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,removed,TE7Fecv2PmrHiYAtisis2F29cSEPvJCeBF,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,removed,TFgtqi313JTqxFKVTrB4uFPTEgzpNBy68U,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,removed,TV2mzcTMaCpKGJzbFgQFKtXPCqMr4C1i8a,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x1d48963dd8fada6ab5c2c7b92eba81ecc5030270,avalanche,,exchange,Robinhood,Robinhood (proof-of-reserves),defillama-cex
+2026-12-07,added,0x4B431ec432CC11ebd4E460D8eC12057F07b2FFf6,avalanche,,exchange,Robinhood,Robinhood (proof-of-reserves),defillama-cex
+2026-12-07,added,0xd4A91E5023406903afF83225186e1d1eD18CA587,avalanche,,exchange,Robinhood,Robinhood (proof-of-reserves),defillama-cex
+2026-12-07,added,0x26f9c789dae102d9dcbbbd9f7a9dddadbe1e92e5,bsc,,exchange,Tothemoon,Tothemoon (proof-of-reserves),defillama-cex
+2026-12-07,added,0x8db144eef6d8a4f5c20d582d75dd7f209e53f75b,bsc,,exchange,Tothemoon,Tothemoon (proof-of-reserves),defillama-cex
+2026-12-07,added,0xd5f9f6c8fad5dad4360ba1b827bfdfe20185dd23,bsc,,exchange,Tothemoon,Tothemoon (proof-of-reserves),defillama-cex
+2026-12-07,added,0x0f858e991ab1c7ba63af079a5beae82c456d2792,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x166f30faa064cc497bea9655a61a5b875d984e0b,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x2d3acf915847747f2240c0df2e63f6bb573a5c37,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x4c34ba09c879ee8578f8db818161263f8b8b43c8,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x65fff790c3f226a8e9cf53cdd4d830ab3eaeb3d7,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x738e8d3f63c3a160474e40f04d3f4e9278172f2d,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x807eebe39898a2017875784481e84e93b8336e06,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x8d2f7e896af060e8869d3f6846d1418a04885a84,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0x90f8922c594a1f0d8fa82e61f9d2fcaf4ad10e99,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xa07b2485237c0530c7b4b24fb89b17642910f23c,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xb2952f9998ea7da5e19c992f4d60755df8a49286,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xbe9acd80a85e95d6ed169d23b63158747168ca6d,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xde07e186be419991bb672d49f74ba2eab06e66a3,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xea893b8bb9ba8b3b995411ffd5605f88ff58b3c1,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xed6270ad15521a815a544f28a1e9cc4a3725f2e5,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xf4da516a7b91bbc66ab3809c512dc3507335be27,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,0xf708509aa2cf0b1f9bac59825b53bede2dc48b53,ethereum,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TB1VRAtYchGQHR8TWjGrNfAE3QKpzepCEg,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TBNo9qycsaNkj7v7W1GhwsjLJra5dHmKm3,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TBTVpweQzk5xgADS3GgNu47ZaDNuC4gbQd,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TCWGtBSyWx8kXwGkQXZtDwNCqMy2wV8QLg,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TCaASkTicqNzPbQK45nTAZ3aQPPzJx7V94,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TD2kMwuDMhZdAzT1pdsDRWL3tzbuGA7tC8,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDEMxJyyjh4hS7JM9rxdbVk7sRrBJjzV4p,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDPwxUZ8KhFMXyKfXezhwAB52kRx3ckK63,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDZs99ZKru6rzS7qBtL5hRMWenRTYDJjEY,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDeNKVJJ4zsDS7GtBW7ZBoWxeWWAFXXWaU,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDhmw867oagM18Ea5bzMjC1AHysRHXg3P4,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDv7jfdKKroHWyH5uMHswYG916xbffcw2w,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TDwQdZhqR1imQPKbe7h12qkhrMjLUn3wtp,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TE6LrDBmf5d6hd3KaX1gxAJrCXaTEQkLa1,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TEMsFimQG8AWjaJqhVBP17ji5crgcUCu16,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TEVgZFR1Z1yTkGz4cmGHHw8o6crqayece7,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TEkcom7U3nvrEJczhyDGsL5EsGUEYnDSuD,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TEqReB1sdKxfDPw1DskGnGzFJVGNtJuXLG,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TEzd8YSbrS9GzDTrSux584SgnyPvYs6hqm,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TF3VS9sivYSNNGqnqDy1fUcFZhRE2BPvrZ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TF4GPkGBXtdcbrtEn9m88yMNbKXhM8L7wK,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFQprkB99nngYxv1pDgUXi1DSKef5DqFXi,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFadNz65QZotTnsdpFFQ7uvkjqqEdjoRc5,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFeiV8VunBQnENhdQiDt7wBqiBq4osXSP4,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFfoSzVAvZGfdeTL4k1uCXaBT43oYkfgCK,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFmDBSvMAPABdyjYtRj3Ustn9cyQBo3HAS,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFqV77VF4v7HZD3KppmTz85ogDqHkZ7KB1,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TFwqyT5UxxPZqUCSrRCwJa2XrEziPGjbRN,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TG4v7ZknMKxLCU4ouwvivKKvS1fEZzbxCQ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TG6KzQ7pwvM3uG4csXtxcezYe9RZeduXzH,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TGUfmYUwc1zdbGScYMfLuE8U7RPC91tXko,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TGbnZm6WqgjjAiZx48u48SHq4eGoeXu5SG,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TGkZuGt827GhwWQzozbcGkwKmzyzEBKRxE,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TGn9i8nBrN2ULPns5uU7x5RpkzbQbRJuUW,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,THZTizn7gNU9KyGzPX61k2MhpKnEVWa4He,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,THkARsuiyS4TvSmzJu2t8v5Y9EKRyyoMCz,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TJKdNVQfsHGVTU8zSfHyoZkd4xRLSH4YzV,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TJcmjJKK8uzMqgzhSQMYyVTQ526Kcy22J7,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TKBhp3fmVPw4VHMqj5jSMmKwLFRZViB6q1,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TKKhD2k9LoELWbrPkKetvb9PbzwebRCfv6,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TKQpdR6pHHipv5UGmXGWLhQVJ8ZcU8kffs,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TKUBrqSwKbPnFA9fXMZtSfJJ36tfVHcuTd,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TKVtnBTNKDS7g1TGEt32Q4cxjVgRwKqyNC,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TL1YSUzKi9MoaxroQhm8nWDFje7NsmPUUe,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TLUNpTTUGkQ3RD3o2R65ukFWKRwtujeBDT,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TMeVeX3rTfjTJMiEYFEpqwACoKhjMHcNPF,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TMp4vjGqFXY45AnjfNr2tKxTY6GvzJ6bof,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TN3hKn62mBDHnDXLwVa7Eku25jaoD7oweU,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TNMFR32MbP2NHjPZcqKq95uzSiBRohKoCt,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TNYETjywVeENH7wcZB3tuWePcBKpwrd9qu,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TNe9orr5ensV3j1HLDQHGZdPdxNbczQ6zL,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TNpiAQXPzxF4HeqVvzNqtCn7yLDYm9YjfR,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TP6qhc6a33HAHiSNXtv97gJ6PxZz5cyfWy,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TPQfqERSdFqYEBn93H3SmusZrzqKbkhTjf,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TPVDqjvKB3JqPE1s7xWw5viq7J7sSiEg7M,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TPXFDrM8PtzXGXH3635RvazmfX2eFxKAki,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TPfN6NqcPK8JmggWmdgAMXN5Hkg2gkFCpg,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TPzuSrEC6dGeHmPricaJd8ip6D1ADL2Yj2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TQ4FQKSmtbLWWGj14c4bofSEBKT6JoGMnT,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TQ4uyz96TyVPrL1RsXtC51FuJNBqNTmEor,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TRA1x7guGG6Dajiq5FVxTvZqBmmBEQaDxX,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TRQuTHyq6DcL5T48uSE9w21js9JnKHwizz,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TRduspMGwhZJ337vpMx5FvDRXfgMdCaiCW,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TRmeKpenNdCzzK8hgTmANnwrdfLgQAuYu8,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TS1YoDbdqZf3b5xFrhNgRzW7yy2Dwyc3MN,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TSeBwYyvwJd1mj8y221gebavhsWQntpEJu,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TT41sYiQjiSrLJjnB7QqLArSBNRT5VQBe2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TTEru8QZ6SiPLprE91t8mD6orHscCQK4xV,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TTgaSDc8G7xs9UEu48mgJhRWLzxBgupTvx,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TTvzQgE2SnqBu91YaRbFiSuBQ5d1oYdHoS,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TU8VEUXcwbkZnAp34vNoH87xWw9bSFGc1a,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TUCiA1xjxRfPjkzx9C2VcE5vZYBj8fPesv,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TUdnPVt9AiiA5ZLQ26E7xHKpnmUCeGC27H,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TUhQ873F41TsFdfh37u6Ztqn3m72i4mydM,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TUqW3KiBYPxs9uywAnyTt4S5N2buAa29Pu,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TUxn7GcWCLUjCLvWmU9YcLrvARQEFX5dan,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TV7JXmMh6AFaGKR3r8dAByia86uSQsWvhG,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TWCVEAL8gi3mBUg9fn9Cx1pgy5mE312QM9,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TWF3jYdH1QK8B368nBLbeNg59XYzmCxTa7,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TWJragrNx4nuXGNo2AgiqgBDHHrR8fUfTM,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TWbR1kdhwaZVc3XTP4UxkjkSnRSiTPtrG8,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TWwC8Bc8Weg3pwCRrufPRPsr2zP11W2XBV,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TWwCauFNnjvDQJcuP8Q38KesYvvpshgjmj,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TX9fkCSWT1fwmQ1iH5K2ePQ4bta8i5DPiU,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXAfTVQMqYWRtka5PCvntihXsVAjLpq3nj,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXAhXjadU3s69V6oV6vSR62ARbazTxHJRu,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXCX8R7QFv67ppo7cmrrLgonozmfGBF44e,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXCbBK1EcpKEHmF1sQDnS8Js8jn7xzopPJ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXb8BwtAmqdnxAdw5694XQT2Q53jvXggEz,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXdyXUq8irZsfYJQArigc9f43sstnaUmeJ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXmtWvXM7cfGZWQYRgGUKAF4X3oy8fFmmf,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TXtpzB1zfxhzkJHuiSBy132KvdqcztaZAC,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TY1HHxz8VogpGrBTG4ZJqNgmM8xpbG3sHC,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TY4j4dakkmaqMEmzDxZ65QEecAmxhnwNWy,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TY7PFfXEJ4ojp4wjKa3MrSJg6RUteQsLnB,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-07,added,TY8D5Vb1RVVuaxe4JVj9QytbQhYXhdrRAG,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist

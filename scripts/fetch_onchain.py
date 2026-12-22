@@ -335,8 +335,10 @@ def main():
     for name, fn in (("ransomwhere.json", ransomwhere),
                      ("ransomlook.json", ransomlook),
                      ("freeze_alert.json", freeze_alert),
-                     ("stablecoin_blacklists.json",
-                      lambda: evm_blacklists() + tron_blacklist())):
+                     # separate files: one failing API must not take the
+                     # other chain's blacklist with it
+                     ("blacklists_ethereum.json", evm_blacklists),
+                     ("blacklists_tron.json", tron_blacklist)):
         try:
             save(name, fn())
         except Exception as e:      # keep the previous snapshot on failure

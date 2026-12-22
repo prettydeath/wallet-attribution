@@ -18,8 +18,10 @@ BINANCE = "0x28c6c06298d514db089934071355e5743bf21d60"
 @pytest.fixture(autouse=True)
 def fresh_records():
     build.records.clear()
+    build.SKIPPED.clear()
     yield
     build.records.clear()
+    build.SKIPPED.clear()
 
 
 def final(address, network="ethereum", first_seen=None):
@@ -386,3 +388,70 @@ def test_changelog_keeps_hand_written_notes(tmp_path, monkeypatch):
     assert "- total records: 12" in today and "total records: 10" not in today
     assert "entity → scam" not in today
     assert text.count(f"## {build.TODAY}") == 1 and "## 2020-01-01" in text
+
+
+# --- a source that failed to load must not wipe its rows -----------------------
+
+FROZEN_TRON = "TXyz" + "1" * 30
+FROZEN_ETH = "0x" + "2" * 40
+
+
+def _two_builds(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "OUT", str(tmp_path / "data"))
+    monkeypatch.setattr(build, "ROOT", str(tmp_path))
+    monkeypatch.setattr(build, "_valid", lambda a, n: True)
+    build.add(FROZEN_ETH, "ethereum", "Binance", "Binance 7", "exchange",
+              "eth-labels", "u", "medium")
+    build.add(FROZEN_ETH, "ethereum", "", "USDT blacklisted by Tether",
+              "frozen", "tether-blacklist", "u", "high")
+    build.add(FROZEN_TRON, "tron", "", "USDT blacklisted by Tether",
+              "frozen", "tether-blacklist", "u", "high")
+    build.add(BINANCE, "ethereum", "Binance", "Binance 14", "exchange",
+              "eth-labels", "u", "medium")
+    build.write_outputs()
+    build.records.clear()
+    # build 2: the blacklist fetch failed, only eth-labels loaded
+    build.add(FROZEN_ETH, "ethereum", "Binance", "Binance 7", "exchange",
+              "eth-labels", "u", "medium")
+    build.add(BINANCE, "ethereum", "Binance", "Binance 14", "exchange",
+              "eth-labels", "u", "medium")
+
+
+def test_skipped_source_rows_are_carried_over(tmp_path, monkeypatch):
+    _two_builds(tmp_path, monkeypatch)
+    build.mark_skipped({"tether-blacklist", "circle-blacklist"},
+                       {"ethereum", "tron"}.__contains__)
+    s = build.write_outputs()
+    rows = {r["address"]: r for r in build._read_csv("_all.csv")}
+    assert rows[FROZEN_TRON]["category"] == "frozen"      # not removed
+    assert rows[FROZEN_ETH]["category"] == "frozen"       # not downgraded
+    assert s["total"] == 3
+    assert build._read_csv("removed.csv") == []
+
+
+def test_skip_is_limited_to_its_networks(tmp_path, monkeypatch):
+    _two_builds(tmp_path, monkeypatch)
+    build.mark_skipped({"tether-blacklist"}, lambda n: n not in ("ethereum", "tron"))
+    build.write_outputs()
+    rows = {r["address"]: r for r in build._read_csv("_all.csv")}
+    assert FROZEN_TRON not in rows
+    assert rows[FROZEN_ETH]["category"] == "exchange"
+
+
+def test_mass_removal_is_refused(tmp_path, monkeypatch):
+    _two_builds(tmp_path, monkeypatch)
+    monkeypatch.setattr(build, "MASS_REMOVAL_MIN", 0)
+    monkeypatch.setattr(build, "MASS_REMOVAL_FRAC", 0)
+    monkeypatch.delenv("ALLOW_MASS_REMOVAL", raising=False)
+    before = (tmp_path / "data" / "_all.csv.gz").read_bytes() if (
+        tmp_path / "data" / "_all.csv.gz").exists() else (
+        tmp_path / "data" / "_all.csv").read_bytes()
+    with pytest.raises(build.MassRemoval):
+        build.write_outputs()
+    after = (tmp_path / "data" / "_all.csv.gz").read_bytes() if (
+        tmp_path / "data" / "_all.csv.gz").exists() else (
+        tmp_path / "data" / "_all.csv").read_bytes()
+    assert before == after                      # nothing was written
+    monkeypatch.setenv("ALLOW_MASS_REMOVAL", "1")
+    build.write_outputs()
+    assert {r["address"] for r in build._read_csv("removed.csv")} == {FROZEN_TRON}

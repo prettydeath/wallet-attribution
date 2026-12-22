@@ -923,10 +923,10 @@ STABLE_EXPLORER = {"ethereum": "https://etherscan.io/address/",
                    "tron": "https://tronscan.org/#/contract/"}
 
 
-def load_stablecoin_blacklists():
-    """Addresses currently frozen by Tether / Circle, rebuilt from contract
-    events — authoritative, so confidence is high."""
-    rows = _onchain("stablecoin_blacklists.json")
+def load_stablecoin_blacklists(network):
+    """Addresses currently frozen by Tether / Circle on `network` (ethereum,
+    tron), rebuilt from contract events — authoritative, so confidence is high."""
+    rows = _onchain(f"blacklists_{network}.json")
     if rows is None:
         return 0
     for r in rows:
@@ -934,7 +934,7 @@ def load_stablecoin_blacklists():
             f"{r['token']} blacklisted by {r['issuer']}", "frozen",
             f"{r['issuer'].lower()}-blacklist",
             STABLE_EXPLORER.get(r["network"], "") + r["contract"], "high")
-    print(f"  stablecoin-blacklists: {len(rows)} rows"); return len(rows)
+    print(f"  blacklists {network}: {len(rows)} rows"); return len(rows)
 
 
 FREEZE_ALERT_URL = "https://prettydeath.github.io/usdt-freeze-alert/"
@@ -1114,6 +1114,64 @@ def load_previous():
     return {_key(r): r for r in _read_csv("_all.csv")}
 
 
+# --- sources that could not be loaded this run -------------------------------
+# A source whose raw input is missing or empty (fetch failed, API answered 403,
+# ...) must not wipe its rows from the dataset: they are carried over from the
+# previous build until the source is back. A real delisting shows up only when
+# the source itself loads and no longer lists the address.
+SKIPPED = []          # [(sources, network predicate)]
+
+# Refuse a build that would drop more rows than this at once (set
+# ALLOW_MASS_REMOVAL=1 to accept a genuine large delisting).
+MASS_REMOVAL_MIN = 500
+MASS_REMOVAL_FRAC = 0.002
+
+
+def mark_skipped(sources, networks=None):
+    SKIPPED.append((frozenset(sources), networks or (lambda net: True)))
+
+
+def _skipped_sources(row):
+    """Sources of a previous-build row that were not loaded this run."""
+    srcs = set(filter(None, (row.get("source") or "").split("+")))
+    out = set()
+    for names, on_net in SKIPPED:
+        if on_net(row.get("network", "")):
+            out |= srcs & names
+    return out
+
+
+def carry_over(prev, final):
+    """Keep previous rows whose source was skipped this run (see SKIPPED).
+    Returns the number of rows carried over."""
+    n = 0
+    for k, p in prev.items():
+        lost = _skipped_sources(p)
+        if not lost:
+            continue
+        cur = final.get(k)
+        cur_srcs = set((cur or {}).get("source", "").split("+"))
+        if cur is None or not lost <= cur_srcs:
+            final[k] = {f: p.get(f, "") for f in FIELDS}
+            n += 1
+    return n
+
+
+class MassRemoval(SystemExit):
+    pass
+
+
+def check_mass_removal(prev, changes):
+    removed = sum(1 for c in changes if c["change"] == "removed")
+    limit = max(MASS_REMOVAL_MIN, int(len(prev) * MASS_REMOVAL_FRAC))
+    if removed > limit and os.environ.get("ALLOW_MASS_REMOVAL") != "1":
+        by_src = Counter(c["source"] for c in changes if c["change"] == "removed")
+        raise MassRemoval(
+            f"! refusing to publish: {removed} rows would be removed "
+            f"(limit {limit}); top sources: {by_src.most_common(5)}. "
+            "Check the fetch log; set ALLOW_MASS_REMOVAL=1 if this is real.")
+
+
 CHANGE_FIELDS = ["date", "change", "address", "network", "old_category",
                  "new_category", "entity", "label", "source"]
 REMOVED_FIELDS = ["address", "network", "entity", "label", "category",
@@ -1212,6 +1270,11 @@ def write_outputs():
         p = prev.get(k)
         seen = (p.get("first_seen") or p.get("last_updated")) if p else None
         final[k] = finalize(rec, seen)
+    carried = carry_over(prev, final)
+    if carried:
+        print(f"  carried over {carried} rows of sources not loaded this run")
+    changes = diff_builds(prev, final) if prev else []
+    check_mass_removal(prev, changes)       # before anything is written
 
     by_net = defaultdict(list)
     for rec in final.values():
@@ -1245,7 +1308,6 @@ def write_outputs():
     stats["conflicts"] = len(conflicts)
 
     if prev:          # no baseline on a fresh checkout -> no diff
-        changes = diff_builds(prev, final)
         if changes:   # a no-op re-run keeps the last real diff
             _write("changes.csv", _csv_text(changes, CHANGE_FIELDS))
             n_removed = update_removed(changes, prev, final)
@@ -1285,19 +1347,27 @@ def main():
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
     print("Building attribution dataset...")
-    load_ethlabels()
-    load_cexlist()
-    load_mew()
-    load_ofac()
-    load_defillama_cex()
-    load_graphsense()
-    load_forta()
-    load_etherscanlabels()
-    load_ransomwhere()
-    load_ransomlook()
-    load_stablecoin_blacklists()
-    load_freeze_alert()
-    load_forum_leaks()
+    blacklists = {"tether-blacklist", "circle-blacklist"}
+    eth_tron = {"ethereum", "tron"}.__contains__
+    for loader, sources, nets in (
+            (load_ethlabels, {"eth-labels"}, None),
+            (load_cexlist, {"cex-list"}, None),
+            (load_mew, {"mew-ethereum-lists"}, None),
+            (load_ofac, {"ofac-sdn"}, None),
+            (load_defillama_cex, {"defillama-cex"}, None),
+            (load_graphsense, {"graphsense"}, None),
+            (load_forta, {"forta"}, None),
+            (load_etherscanlabels, {"etherscan-labels"}, None),
+            (load_ransomwhere, {"ransomwhere"}, None),
+            (load_ransomlook, {"ransomlook"}, None),
+            (lambda: load_stablecoin_blacklists("ethereum"), blacklists,
+             {"ethereum"}.__contains__),
+            (lambda: load_stablecoin_blacklists("tron"), blacklists,
+             {"tron"}.__contains__),
+            (load_freeze_alert, blacklists, lambda n: not eth_tron(n)),
+            (load_forum_leaks, {"forum-leaks"}, None)):
+        if not loader():          # missing / empty input -> keep old rows
+            mark_skipped(sources, nets)
     load_enriched()
     stats = write_outputs()
     from render_assets import render       # README badges + charts

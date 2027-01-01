@@ -1,102 +1,69 @@
 date,change,address,network,old_category,new_category,entity,label,source
-2026-12-22,removed,TBwYT7av6NaD8BxAdmTjyboaZ5Fr6B571e,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,removed,TEHGE1zv6UmTdU3Z4PTDELhxLqqZf4o3Sc,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,removed,TTRx7PkzEDyZAxYaWo9yeCCFPkCwyiffje,tron,frozen,,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,0x1FE4b8D90a1C7848FCcc189b23f5D318b98BDc90,avalanche,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,0x94e7A5dCbE816e498b89aB752661904E2F56c485,avalanche,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,0xC5302ab647Bb3b5ebf2A07aCDA03dB352C5E4Bff,avalanche,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,0xe8bf78018d5cfa419f3e96fd159d8ee66906230c,avalanche,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,1BrasiLb2KMbdtuhb1chAVnS2FvcNGfV9J,bitcoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1q6qy9na6gqx44kpfdhn586hdecuzxa53snyurq4,bitcoin,,exchange,Toobit,Toobit (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1q7dyf3uqpr4s5a87a4gkcw7t74u0rxzr76mgmxv,bitcoin,,exchange,Biconomy.com,Biconomy.com (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1qdca77e2gr5wsatvpe2narhmskvpcz4szvpv8q3,bitcoin,,exchange,Biconomy.com,Biconomy.com (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1qpy7j4ck2ytthl8lcu5cm6ryjeu0nr7sk76q4zx,bitcoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1qr0netg2yrfnsmrwkvag74jpcq4pwyjvh795avv,bitcoin,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1quvvgsuyky3lccuhdwte0jyq7d0d7lvmkrv7p7u,bitcoin,,exchange,Toobit,Toobit (proof-of-reserves),defillama-cex
-2026-12-22,added,bc1qz2e9mgn0awjwmwxxkzlj0s42yegqtkktys6t7w,bitcoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,1BrasiLb2KMbdtuhb1chAVnS2FvcNGfV9J,dogecoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,DF6jz1MEUGxKJCKSgDiotiQTvXzhP42Nfp,dogecoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,DSAu8S1pBgiJdMS5113Pg7DR8dRLB5fx3D,dogecoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,DURXeUVmSkkmNEDwut7vTE2dQGgxU2cVAw,dogecoin,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,0x1FE4b8D90a1C7848FCcc189b23f5D318b98BDc90,ethereum,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,0xC5302ab647Bb3b5ebf2A07aCDA03dB352C5E4Bff,ethereum,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,0xbB4881046aF523231cd85Bf7f38A20F316EFf310,ethereum,,exchange,Bitunix,Bitunix (proof-of-reserves),defillama-cex
-2026-12-22,added,0xe8bf78018d5cfa419f3e96fd159d8ee66906230c,ethereum,,exchange,Gate.io,Gate.io (proof-of-reserves),defillama-cex
-2026-12-22,added,B1UaEBdMwDqRzRJV1KqoqhKAUzYUteHoZmiVn6FPjVQr,solana,,exchange,LeveX,LeveX (proof-of-reserves),defillama-cex
-2026-12-22,added,GCCFXSRGJWI3Q5YOK6OFBHVUIVHJJIFMRBGNQN7XMJCGWCUAZICGBQAQ,ton,,exchange,Brasil Bitcoin,Brasil Bitcoin (proof-of-reserves),defillama-cex
-2026-12-22,added,TAHubrVkKerCSphDoc5A4xu4A9DFC4i1dr,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TASVfV6hphcNvGBDWnR2Nk3KhazcLtqArP,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TAYH8pS6R37UeKSJDFxxSxfd4y1W4bwhhc,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TAsZjwZ63Jno6qneG9fRYtqz1mWpUtadPj,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TBURXV4ArwMFDb5RiFjedMiMHhYv2cHjcQ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TBoe2yvExdf84BFtTmstohpcK9igu3T2Sa,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TBzrQ2kYHdRQoBvE8tCeuQbASwLLdCXT19,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TCZroLyapapfz532putXbsmLT1oMZtSsTG,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TCnrTygXZdV4Q9Vbpnqk2q1UPKMg6YJrFi,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TDC6QoASYqjfaKLGHN7dXonEsLnMWH5ujX,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TDHqYGhuhjtoRLPnB32Sv6b1SNzyFkFfQ7,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TDf8vqGwVvkRL6SrSbdLyHndXsERqKKTfB,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TE2doK3KBe35cpkLaXkfMViFd4yKQMSuGu,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TECxSjcJ6YgraCg98VWT2e7bGRh2gK4Swp,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TEdVKNZQXfvZ9JaE5uu8eQfgrJuJX6x8ay,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TEh28Dv2n1DkijUXhYTEAXomPN9RvjLjf2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TF4U1tsQ9YxFBg6gxycJZTBzN3aMnpfCx8,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TF76nsFi9NYcTWhhbvyn2e6v4PY76sRPfg,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TFAmZMCRvkMUreWSxvAMBZHwz7g8XY2eHN,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TFK28ibJTdfikBA8xfJjneCofz3PKveMNR,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TFRMgzKEtbAoGLSrG2gpsghoeZhXXkujLq,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TFX76zndqirw9fXf5UQtou4gu5cK42QpFE,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TGjQdhgd66Frj95yRgbeKEaTAX2jxPFnRR,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,THL6UWBUwMjd6SrirD4SZVMgWgGbZFLnsC,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,THwhPdbCZs6V85Myza7Tged3wpnkFiEun2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TJ1cJUBFbU644rRPk9FKseMf7ZoHF4h4Fj,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TJ7Th6b5LLQhEpjgLGzuAwGBvUG5c54HxZ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TJGCzVQMwD71wMmSVf3eBkTcUYtRCosCqS,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TJLjvcehYHrs1Grb4ixgHrnSMo7FHdY3qm,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TJcz7bquoiyTEs6qDFnUqHmFMKuWUM2kdz,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TJfDyg8LTGPPfKBZvuSSHvE875hPab6fRy,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TKGtdv2MJC7Cga6MU4HfttqfgKbCXbF6Du,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TKZ2QfBmk3mHT3WEHH5DWZLFQ3MiWpDHoo,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TKjTNTDX7zTmCPUQu3p84U3M9ECbs5S4nm,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TKjZVRK6J4pYRXT6nmEJVSCyydVd7gAeCN,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TKmPFxAd5pUBGB7SGWEAfprrSaUp4Ucebs,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TKwTraztyTrdcr2bQmT9TzuvC9JMcH5JDX,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TL5NMRH78sWEoC8uRvo5s37B2KSxPfXvsT,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TL6xq9WuBSJD99gd6WeiTpRitqGeGxhjXy,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLK6NB6SkdHUbo8MjDyyiRh5cfzDLFywHi,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLMXHbr6PDs1nxbAZBSVvFMryxYwgFEbaX,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLSjJRg6KCipTjWXSK2GCasByzrpqm4Tqv,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLYpHLknvcGu6JzzjP8MCBHDLTaPJ2bN9N,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLra3hazwh3heQkcrsAfn3PonipuV8U9y4,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLwaPEM7sUTCzbLnoxtjc9mwYe5bFGHD8B,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLxJebPGWhEbvRS1mtyV7wjtwmbQVye73A,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TLzXWW4wynoBbRbyN6SAkG8hzs3iDZoRUG,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TM73Wx7hWuoKJchE5tNahxwod5jNNdVrg4,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TMFkcjc5U9pRg8QZ6A5V8DzcxeppEadXvx,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TMcqxFkknKAz7fxECJHuZHo3ehJUTVUuEP,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TN3nJpNoXn4YYznFhx6ohqH7KDY3kdfLs9,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TN6Vi6zUwx9F1j2YRrnZp7iFkq4w6w6j3k,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TNRPAeJ4fqD3kfpMVLZSLw48k9uAjvgY6d,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TP6ZUGUhpLcofTqYSdhisjiRawb3cDLvFF,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TPAwQBDyhgBukNopDLRZLkFK5mxaeq51Rh,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TPhmezRqqZTTF8FusJJ4QzEX2G4PkzYNU9,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TPmPEUPJVcBdpszUVM9LSLGmxJtAbmTfpm,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TPoWdjUznJcpDMRXHxxq9aBWMvV2mDi8Nt,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TQ1s4ZtfZEAus459acr55n7uyRq2KR1Hfq,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TQCw9DJxHu41rAa4eJfJwS6CX9Tog1TRZm,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TQL8wufbLQkeUDtFzKkgUFxhs5u9yoh8Hr,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TQQQZrjCPPghMS6mSJtBusK5SvrRqr8Lf5,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TSqPhbzQ3Wd3y72horoDzYphrgf5ajsn3y,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TUd5LeKnyCA7KSBxp6iPh7ohYQGXycHWkQ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TUhEkwZnUSv6cCzcAHf8B3aYrsSA4cSrGd,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TWDP85kGTJ2NHUgVt5E4Uo6dynciCh1yhE,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TWc7UKBGhbPCAiLAWxaDR2onNuRJv3Ehrs,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TWruME4upb8ukadYbbWcNy7sazTtJ6E6fk,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TXhibtyMfitAyYWwcBZVsyA8EjEGpCApnW,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TY67ofFFezezpYyy3TotT9VUpzpHL5KQbj,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TYAJuh1ynH2REbr9sng1zRj2VXfekiLYfN,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TYQx3EbPvppLjJN1nUFZQGKz2kQ4s7dhqU,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TYfyx99eTNr9YqCvy8sruZLK9ikZHfrUZF,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TYtco66sRYv2QrKVt5qV77nYtvWpV1aeY7,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TZ3SuNcL28Yzs2P5nvXWZ43RD5M5ar5jj2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
-2026-12-22,added,TZ9cy2GsyS25Na1y8jAEaW5dSSft5JQNNa,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,12US8Zpaz4kDccmsQMhxTCEBkjQdjysDDk,bitcoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,1FzbGDDHXbHuQeeVQDTmDuhS8XttdXaLhA,bitcoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,1N9fW4j4MhyFap4CoRuo1t13QMQXruu1ff,bitcoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q02pr36v0eqwkess59gwdwtju4r9rzzyx0d8yp4,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q2mxgw09mcc6ypupkmlgk3jtkwfye6vlq7da5v2,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q42kvqt0e3f27qhd2ucnprarl5ywpuj7tu0h9v2,bitcoin,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q4pykf62w0qarhekwtj6kguwgt0a34dcwnmnjkg,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q4w2krmj2hdy0lvd4s7am28uc9m07xe4k09ssz2,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q50yfyplglam9830u4yk2tm6fq236fwfls5eu2z,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q53m8w47p9n07tzavjfhrtfzqf95054gx0wlt2g,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q53mpynyadu8tg2jynhyv74tkk96whpgkeff084,bitcoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q7h3zhfqa64zm06f3xplaw8ul6389gkhksf8nnj,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1q9hsph3w7ttjfatp2pnqjqrzxqdtna5pdu57pd2,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qauuwm79lmmhyddqe0j5y3dd3t65k50ge003ssw,bitcoin,,exchange,ProBit Global,ProBit Global (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qdwtwp2mqjzrqhjz836eeuksj4t7m3kh3lt5qhj,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qe245yv8y64snrvu0sadvdfet6s496utdqzxe7t,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qfgzsl8cknza07mmlddu9mf74mpp4ek4gjzctkf,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qgksneln0yeegd7ulkcmp88dn73788xksa8vsy8,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qgntdfc5xa2pw506jegwgwkhm7dlrd3c7mjnjck,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qksqpyzu95ht96ldgyamrhghrfq4uz764hz4dqq,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qm78vqumq0k6dmxy6ed0nwt0pmhpwpywpaly9s7,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qmc2ydnj6ykdar9fzlnelk6wt3ej040cf7ujard,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qmt8m9k0as73rg76n8c79zxzqg7q7h3encmjp2p,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qn5xr00mwd43xtfv406d06lsqqyah5eauxyp6va,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qsv9nh8nm57sh3r5jdx863slurwraka8ste7yyd,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qsxuc362y6u5d64jlxas9qssv295zffdgtaxxmz,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1que7e3xgkneryjhvpws643nlxnstrnuasnavd4t,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qullphdh963gnqk7ke38ccua9d73htw7acgg2jm,bitcoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qvle7xzx96v7m9mf7dn5alszptj2hzne8t9hsnq,bitcoin,,exchange,Gemini,Gemini (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qvsn7duudjjey96lju20fle2jzd6auzmc6cxmy7,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qyna5zfcvdptuz69jylpdprslu2cv8hlwgaz9d3,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qzq59tf7jxah3zdgc8y5p2uzdgsqnmma39wzltm,bitcoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,bc1qzz6wf3x8ekphaq9dncw0z69qz4mzmmwfxvqlrq,bitcoin,,exchange,Bitvavo,Bitvavo (proof-of-reserves),defillama-cex
+2026-12-28,added,0x040D6D590f4deb5013CdfdD7cD0df46eC9fe0f3F,bsc,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,0x5baae188c8326f518f6269eb34bb105369660c5d,bsc,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,DK4ov8uQFQDKfU8vFTz8FWiEFRg38vkVYP,dogecoin,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,0x040D6D590f4deb5013CdfdD7cD0df46eC9fe0f3F,ethereum,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,0x5baae188c8326f518f6269eb34bb105369660c5d,ethereum,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,0xfb30ed3485b30303965fcbac84d6e7bf239e75f7,ethereum,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,kaspa:qypl3h6fr7s4ucajp9ufhq9rsf8ncghsu3y6jskdq5puceen52v77yqpwapwtp9,litecoin,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,2B6LPPUeuuEHWJw4GRcYABA9sBeqNdBpTEj1EVQaha6U,solana,,exchange,Bitget,Bitget (proof-of-reserves),defillama-cex
+2026-12-28,added,TB1GGC6JVDLphCnp2ijuntjVLhPEwwCZhZ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TDuF7R7QxX8Tm53kRbH7PqLQ5NpoQH63fd,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TEromnkh9TGEtiKRqEgrUTNLur7Tz2tgHY,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TFEKnpdLw9V1no7aXEJCy8oufKPkkMTnPq,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TFHeiam864NwxrCyuj18fSZrbtrXT5WKLv,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TFMgN6PTNLDisX1JzKrbJ9Kv8nmHuWZkZQ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TGnemYp8P9kBXbz2rSwEoDn77SKRTmKEtF,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,THTZTU1x8FpbwY5RkYsVa5qZh6c3ZzXx6u,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,THuhSNJ7tUwdDktrSj3edoKtJj5CWvJGMA,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TKYqptTcgQjmibSBsHdeuuTYVXHJ3MGLjA,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TKi35KXYHVMguY9x8WiN9DiMYzV6UKtnQr,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TMS7DdEjhtPHZJpJyLaR63uAbs6tHTV3Gv,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TMr8pEiagqy8ugiYSmzof4mUrUeLQBd3F6,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TMu2TNZ89N867agNbaWPx5jiLxQnNFicmd,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TNBtUELLxVp32hPe3zKwFGYrKPPzjTTpLw,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TNbGjCX1m6iLQtyngArUoP8r8CUvhsAjc2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TPFYYie9Z4G4VGcx5dvcLkS6uVvt1U2bfZ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TTJSNyNUDEfxksaEGjN5hgQsvXSeHvK8Re,tron,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
+2026-12-28,added,TTidfFNgKiBKqxEewXFLtjQGbv3oLXCDP8,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TUiMeQD3wFiFkVVSRFNj4a5Y9ufXuBTVes,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TV5QKHGAaHeEYunBWKi5HdQehRvqoUqDB6,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TWMQRaPFivgQ2TP3sFz5mRowhdzXtiF5DE,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TWh5CLZ2TWXhRnkKycnxBZDfPg5iPB65E9,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TX8zYsQRSxoTSSf5SQEe9H8nNhQSVzLhjZ,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TXJ9JWjndMkCfe9swnrWFp9FZB8cMRtiRs,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TXuc6H4NV7GypfZyKfeSurjf3Z5vgxkbX2,tron,,frozen,,USDT blacklisted by Tether,tether-blacklist
+2026-12-28,added,TYiKHAkjs2PR91aRcTVmSKT4orzVt4KZvV,tron,,exchange,CoinW,CoinW (proof-of-reserves),defillama-cex
